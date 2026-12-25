@@ -91,7 +91,7 @@ nav .btn{min-height:44px;padding:8px 22px;color:#fff}
 .pr li{display:block;padding:0}.pr li a{display:grid;grid-template-columns:1fr 5em 6em;gap:8px;padding:15px 0;align-items:baseline;text-decoration:none}.pr.c li a{grid-template-columns:1fr 6em}
 .pr a>:nth-last-child(2){text-align:right;white-space:nowrap}.pr.c a>:first-child{text-align:left}.pr a:hover span:first-child{text-decoration:underline;text-underline-offset:5px}
 .rit .p a{display:block;font-size:16px;font-weight:400;margin-top:2px;text-underline-offset:5px}
-.prat .w{display:grid;grid-template-columns:auto 1fr;gap:clamp(22px,4vw,52px);align-items:center;max-width:820px}.prat .fig{height:clamp(130px,18vw,210px);width:auto}.prat p{font-size:clamp(18px,2vw,21px);margin-top:10px}
+.prat .w{display:grid;grid-template-columns:auto 1fr;gap:clamp(28px,6vw,88px);align-items:center;max-width:1000px}.prat .fig{height:clamp(190px,30vw,380px);width:auto}.prat p{font-size:18px;margin-top:16px;max-width:36em}.prat .it{font-size:clamp(21px,2.4vw,26px);margin-top:8px}
 .resa{background:var(--blush)}.resa .w{max-width:820px}.resa h2{text-align:center;margin-bottom:12px}.resa .intro{text-align:center;margin-bottom:32px}
 .panneau{background:var(--cream);border-radius:clamp(20px,3vw,32px);padding:clamp(22px,4vw,44px);outline:0}
 .panneau[hidden],[hidden]{display:none!important}
@@ -110,7 +110,7 @@ nav .btn{min-height:44px;padding:8px 22px;color:#fff}
 #fiche{text-align:center}#fiche .grand{font-size:21px;font-weight:700;color:var(--plum);margin:14px 0 4px}#fiche .acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:20px}
 .btn.clair{background:#fff;color:var(--plum);box-shadow:inset 0 0 0 1.5px var(--plum)}.lien{background:none;border:0;padding:10px;min-height:44px;font:inherit;color:var(--plum);text-decoration:underline;text-underline-offset:5px;cursor:pointer}
 #ferme{text-align:center;font-size:19px}#coord{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:22px;font-size:19px}#coord:empty{display:none}
-@media(max-width:520px){.pr li a{grid-template-columns:1fr 4em 5.2em}.duo2,.opt{grid-template-columns:1fr}.prat .w{grid-template-columns:1fr;text-align:center}.prat .fig{display:none}}
+@media(max-width:520px){.pr li a{grid-template-columns:1fr 4em 5.2em}.duo2,.opt{grid-template-columns:1fr}.prat .w{grid-template-columns:1fr}.prat .fig{display:none}}
 @media(max-width:820px){
 nav a:not(.btn){display:none}
 .hero .w{grid-template-columns:1fr;min-height:0;padding:26px 0 48px;text-align:center;justify-items:center}
@@ -221,11 +221,14 @@ nav a:not(.btn){display:none}
 <div class="steps"><p><b>Pour vous</b>15 CHF de réduction sur votre premier soin.</p><p><b>Pour votre marraine</b>Une fois ce soin effectué et réglé, 15 CHF de réduction sur son prochain soin.</p></div>
 <p class="fine"><b>Soins de 60 min minimum, hors cures.</b> Une réduction par séance, non cumulable avec une autre remise. Les deux soins donnent droit aux tampons de fidélité.</p></div></section>
 
-<section class="prat" id="praticienne"><div class="w"><svg class="fig" viewBox="0 0 720 950" aria-hidden="true"><use href="#em"/></svg><div><h2>Kernamie Auger</h2><p>Praticienne diplômée, elle exerce depuis 4 ans. Elle a effectué des stages dans différents pays afin de perfectionner ses techniques et son savoir-faire.</p></div></div></section>
+<section class="prat" id="praticienne"><div class="w"><svg class="fig" viewBox="0 0 720 950" aria-hidden="true"><use href="#em"/></svg><div><h2>Kernamie Auger</h2><p class="it">Praticienne en massage</p>
+<p>Diplômée et forte de quatre ans d’expérience, Kernamie Auger a effectué des stages dans différents pays afin de perfectionner ses techniques et son savoir-faire.</p>
+<p>Elle pratique le massage relaxant, le massage décontractant et le massage crânien, séparément ou réunis dans les rituels signature. À chaque séance, elle adapte la pression et les zones travaillées à vos envies, des gestes doux et enveloppants à un travail plus profond sur les tensions.</p>
+<p>Amatera vous reçoit sur rendez-vous, à <span class="nb">La Chaux-de-Fonds</span>, pour des soins exclusivement réservés aux femmes.</p></div></div></section>
 
 <section class="soon"><p>Prochainement</p><ul><li>Drainage lymphatique manuel</li><li>Réflexologie plantaire</li></ul></section>
 
-<section class="resa" id="rendez-vous"><div class="w"><h2>Prendre rendez-vous</h2><p class="intro">Kernamie Auger vous reçoit à <span class="nb">La Chaux-de-Fonds</span>. Les soins sont réservés aux femmes.<br><b id="ouverture"></b></p>
+<section class="resa" id="rendez-vous"><div class="w"><h2>Prendre rendez-vous</h2><p class="intro">Amatera vous reçoit à <span class="nb">La Chaux-de-Fonds</span>. Les soins sont réservés aux femmes.<br><b id="ouverture"></b></p>
 <p id="ferme" hidden>La réservation en ligne n’est pas encore ouverte.</p>
 <form class="panneau" id="resa" hidden novalidate>
 <label for="soin">Votre soin</label><select id="soin" name="soin"></select>
