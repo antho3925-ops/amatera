@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Amatera</title>
+<meta name="description" content="Amatera, massages réservés aux femmes à La Chaux-de-Fonds. Massage relaxant ou décontractant, massage crânien et rituels signature.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f8e5e4">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap">
+<style>
+:root{color-scheme:light;--cream:#fff8f6;--blush:#f8e5e4;--rose:#d392a4;--gold:#b99654;--plum:#7f4155;--deep:#673245;--ink:#4d3139;--line:#ead5d4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.6 Lato,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}ul{list-style:none}
+h2,h3,.it{font-family:"Playfair Display",Georgia,serif;font-weight:400;color:var(--plum)}
+h2{font-size:clamp(34px,4.6vw,52px);line-height:1.1;text-wrap:balance}
+h3{font-size:clamp(26px,3vw,34px);line-height:1.2}
+.it{font-style:italic}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--plum);outline-offset:4px;border-radius:4px}
+.w{max-width:1160px;margin:auto}
+section,footer{padding:clamp(60px,8vw,112px) max(5vw,20px)}
+.o{fill:#c4a469}.r{fill:var(--rose)}.nb{white-space:nowrap}
+header{position:sticky;top:0;z-index:5;background:var(--blush);padding:0 max(5vw,20px)}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:64px}
+header .home{display:flex;padding:14px 0}header .home svg{height:20px;width:auto;fill:#985f71;display:block}
+nav{display:flex;align-items:center;gap:clamp(16px,2.4vw,32px)}
+nav a{text-decoration:none;padding:10px 0;color:var(--deep)}nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 26px;border-radius:99px;background:var(--plum);color:#fff;font-weight:700;text-decoration:none}
+.btn:hover{background:var(--deep);text-decoration:none}
+nav .btn{min-height:44px;padding:8px 22px;color:#fff}
+.hero{position:relative;overflow:hidden;background:var(--blush);padding-block:0}
+.hero .w{position:relative;display:grid;grid-template-columns:1fr 1fr;align-items:center;min-height:min(760px,calc(100svh - 64px))}
+.disc{position:absolute;border-radius:50%;background:var(--cream);width:max(62vw,760px);aspect-ratio:1;left:49%;top:50%;translate:0 -50%;box-shadow:0 0 0 14px var(--blush),0 0 0 15.5px var(--gold),0 0 0 28px var(--blush),0 0 0 29.5px var(--gold)}
+.hero .fig{justify-self:center;height:min(620px,76svh);width:auto;max-width:100%;margin-left:12%}
+.hero h1 svg{display:block;width:min(100%,480px);height:auto;fill:#985f71}
+.hero .lead{font-size:clamp(20px,2.1vw,25px);line-height:1.45;margin:26px 0 8px;max-width:22em}
+.hero .it{font-size:clamp(20px,2vw,24px);margin-bottom:34px}
+.rule{display:flex;align-items:center;gap:clamp(18px,4vw,48px);margin-bottom:clamp(40px,5vw,68px)}
+.rule::before,.rule::after{content:"";flex:1;height:1.5px;background:var(--gold)}
+.two{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(44px,7vw,100px)}
+.two h3+p{margin-top:12px;max-width:34em}
+.pr{margin-top:22px}
+.pr li{display:grid;grid-template-columns:1fr 5em 6em;gap:8px;padding:15px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.pr li>:nth-last-child(2){text-align:right;white-space:nowrap}
+.pr b{text-align:right;color:var(--plum);white-space:nowrap;font-size:19px}
+.pr.c li{grid-template-columns:1fr 6em}.pr.c li>:first-child{text-align:left}
+.rit{background:var(--deep);color:#fbe9e8}
+.rit h2,.rit h3{color:#fff}
+.rit .w>p{margin:14px 0 clamp(30px,4vw,52px);font-size:19px}
+.rit article{display:grid;grid-template-columns:minmax(0,15rem) 1fr 7.5rem;gap:10px clamp(20px,4vw,56px);align-items:center;padding:30px 0;border-top:1px solid #a06a7c}
+.rit h3{font-style:italic;font-size:clamp(32px,3.6vw,42px)}
+.rit .t{font-size:16px}
+.rit .p{text-align:right;font-size:26px;font-weight:700;color:#fff;white-space:nowrap}
+.bar{display:flex;gap:4px}
+.bar span{padding:13px 16px;font-size:16px;line-height:1.3;color:#4a2030;background:#eec3c8}
+.bar span:first-child{border-radius:26px 0 0 26px;padding-left:22px}.bar span:last-child{border-radius:0 26px 26px 0;background:#dcc08a}
+.bar b{display:block}
+.fid .w{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(40px,6vw,88px);align-items:center}
+.fid dl{margin:26px 0;display:grid;gap:0}
+.fid dl div{display:flex;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px solid var(--line)}
+.fid dd{font-weight:700;color:var(--plum)}
+.gift{font-size:18px;margin-top:10px}.fine{font-size:15px;margin-top:16px}
+.card{background:#fff1ef;padding:clamp(12px,1.8vw,20px);box-shadow:0 18px 44px #7f41552b}
+.card>div{border:1.5px solid var(--gold);border-radius:clamp(20px,3vw,32px);padding:clamp(22px,3.6vw,42px) clamp(12px,2.6vw,34px);text-align:center}
+.st{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(8px,1.6vw,18px);margin-bottom:24px}
+.st span{aspect-ratio:1;border:1.5px solid var(--gold);border-radius:50%;background:#fff;display:grid;place-items:center}
+.st svg{height:66%;width:auto;fill:var(--rose)}
+.card h3{font-size:clamp(23px,2.8vw,33px)}
+.par{background:var(--blush);position:relative;overflow:hidden}
+.arc{position:absolute;width:clamp(150px,26vw,380px);aspect-ratio:1;border-radius:50%;background:#f1cfd2;box-shadow:0 0 0 14px var(--blush),0 0 0 15.5px var(--gold),0 0 0 26px var(--blush),0 0 0 27.5px var(--gold)}
+.a1{left:0;top:0;translate:-50% -50%}.a2{right:0;bottom:0;translate:50% 50%}
+.par .w{position:relative;max-width:820px;text-align:center}
+.par h2{font-size:clamp(40px,6.4vw,72px)}
+.par .it{font-size:clamp(20px,2.4vw,26px);margin:14px 0 40px}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,64px);text-align:left;margin-bottom:32px}
+.steps b{display:block;color:var(--plum);font-size:20px;margin-bottom:4px}
+.soon{padding-top:0;padding-bottom:clamp(56px,7vw,90px);text-align:center}
+.soon p{color:var(--plum);font-weight:700}
+.soon ul{display:flex;flex-wrap:wrap;justify-content:center;gap:6px clamp(28px,6vw,80px);margin-top:10px}
+.soon li{font:400 clamp(23px,2.8vw,32px)/1.3 "Playfair Display",Georgia,serif}
+.pied{background:var(--deep);color:#fbe9e8;padding-bottom:36px}
+.pied .top{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
+.pied h2{color:#fff}.pied .top p{margin-top:16px;font-size:19px;max-width:32em}
+.pied .fig{height:clamp(190px,24vw,290px);width:auto}
+.end{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 30px;margin-top:clamp(44px,6vw,80px);padding-top:24px;border-top:1px solid #a06a7c;font-size:15px}
+.pr li{display:block;padding:0}.pr li a{display:grid;grid-template-columns:1fr 5em 6em;gap:8px;padding:15px 0;align-items:baseline;text-decoration:none}.pr.c li a{grid-template-columns:1fr 6em}
+.pr a>:nth-last-child(2){text-align:right;white-space:nowrap}.pr.c a>:first-child{text-align:left}.pr a:hover span:first-child{text-decoration:underline;text-underline-offset:5px}
+.rit .p a{display:block;font-size:16px;font-weight:400;margin-top:2px;text-underline-offset:5px}
+.prat .w{display:grid;grid-template-columns:auto 1fr;gap:clamp(22px,4vw,52px);align-items:center;max-width:820px}.prat .fig{height:clamp(130px,18vw,210px);width:auto}.prat p{font-size:clamp(18px,2vw,21px);margin-top:10px}
+.resa{background:var(--blush)}.resa .w{max-width:820px}.resa h2{text-align:center;margin-bottom:12px}.resa .intro{text-align:center;margin-bottom:32px}
+.panneau{background:var(--cream);border-radius:clamp(20px,3vw,32px);padding:clamp(22px,4vw,44px);outline:0}
+.panneau[hidden],[hidden]{display:none!important}
+.panneau label,.panneau legend{font-weight:700;color:var(--plum)}
+.panneau select,.panneau input:not([type=radio],[type=checkbox]){display:block;width:100%;min-height:52px;margin-top:6px;padding:10px 14px;border:1px solid #c9a5ab;border-radius:12px;background:#fff;color:var(--ink);font:17px Lato,Arial,sans-serif}
+.panneau fieldset{border:0;margin:26px 0 0;padding:0}.panneau legend{padding:0;margin-bottom:10px}
+.opt{display:grid;grid-template-columns:1fr 1fr;gap:10px}.panneau .opt label{display:flex;align-items:center;gap:10px;min-height:52px;padding:8px 14px;border:1px solid #c9a5ab;border-radius:12px;background:#fff;color:var(--ink);font-weight:400;cursor:pointer}.opt label:has(:checked){border-color:var(--plum);box-shadow:inset 0 0 0 1px var(--plum)}
+.panneau input[type=radio],.panneau input[type=checkbox]{accent-color:var(--plum);width:20px;height:20px;margin:0;flex:none}
+#jours{display:flex;gap:8px;overflow-x:auto;padding:3px 3px 12px;scroll-snap-type:x proximity}#jours button{flex:0 0 66px;display:grid;justify-items:center;padding:9px 4px;scroll-snap-align:start;line-height:1.3;font-size:15px}#jours b{font-size:23px}
+#heures{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:8px;margin-top:8px}#heures p{grid-column:1/-1}#heures p::first-letter{text-transform:uppercase}
+#jours button,#heures button{min-height:46px;border:1px solid #c9a5ab;border-radius:12px;background:#fff;color:var(--ink);font-family:inherit;font-size:16px;cursor:pointer}
+#jours button[aria-pressed=true],#heures button[aria-pressed=true]{background:var(--plum);border-color:var(--plum);color:#fff}
+.duo2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.panneau .ck{display:flex;gap:12px;align-items:center;margin:20px 0;color:var(--ink);font-weight:400;min-height:44px}
+.miel{position:absolute;left:-9999px}#resume{background:#f8e5e4;border-radius:12px;padding:12px 16px;margin-bottom:18px;font-weight:700;color:var(--plum)}
+#err:not(:empty){margin-top:16px;color:#8d1f2b;font-weight:700}.panneau .btn{border:0;font:700 17px Lato,Arial,sans-serif;cursor:pointer}.btn:disabled{opacity:.6}
+#fiche{text-align:center}#fiche .grand{font-size:21px;font-weight:700;color:var(--plum);margin:14px 0 4px}#fiche .acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:20px}
+.btn.clair{background:#fff;color:var(--plum);box-shadow:inset 0 0 0 1.5px var(--plum)}.lien{background:none;border:0;padding:10px;min-height:44px;font:inherit;color:var(--plum);text-decoration:underline;text-underline-offset:5px;cursor:pointer}
+#ferme{text-align:center;font-size:19px}#coord{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:22px;font-size:19px}#coord:empty{display:none}
+@media(max-width:520px){.pr li a{grid-template-columns:1fr 4em 5.2em}.duo2,.opt{grid-template-columns:1fr}.prat .w{grid-template-columns:1fr;text-align:center}.prat .fig{display:none}}
+@media(max-width:820px){
+nav a:not(.btn){display:none}
+.hero .w{grid-template-columns:1fr;min-height:0;padding:26px 0 48px;text-align:center;justify-items:center}
+.hero .fig{order:-1;margin:0;height:min(390px,50svh)}
+.disc{left:50%;top:auto;bottom:20px;translate:-50% 0;width:max(150vw,900px)}
+.hero h1{width:100%;margin-top:18px}.hero h1 svg{margin:auto;width:min(82%,400px)}
+.hero .lead{margin-top:18px}.hero .it{margin-bottom:24px}
+.two,.fid .w{grid-template-columns:1fr}
+.par{padding-bottom:170px}.rit article{grid-template-columns:1fr auto;padding:26px 0}.rit .bar{grid-column:1/-1;grid-row:2;width:100%}
+}
+@media(max-width:520px){.steps{grid-template-columns:1fr}.bar span{padding:11px 10px;font-size:15px}.bar span:first-child{padding-left:16px}.pied .top{grid-template-columns:1fr}.pied .fig{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Mouvement : rien ne bouge si le téléphone demande moins d'animations. */
+.trace mask path{fill:none;stroke:#fff;stroke-width:62;stroke-linecap:round;stroke-dasharray:1 2}.trace .tc{stroke-width:54}
+@media(prefers-reduced-motion:no-preference){
+@keyframes tracer{from{stroke-dashoffset:1.12}to{stroke-dashoffset:0}}
+@keyframes monter{from{opacity:0;transform:translateY(18px)}}
+@keyframes devoiler{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes respirer{50%{transform:translateY(-9px)}}
+@keyframes onde{50%{transform:scale(1.025)}}
+@keyframes etirer{from{transform:scaleX(0)}}
+@keyframes tampon{0%{opacity:0;transform:scale(1.9) rotate(-14deg)}65%{opacity:1;transform:scale(.9)}100%{transform:none}}
+@keyframes glisser{from{transform:translateY(34px)}}
+.trace .ta{animation:tracer 1.7s cubic-bezier(.5,0,.2,1) 0s backwards}
+.trace .tc{animation:tracer 2.3s cubic-bezier(.45,0,.2,1) .3s backwards}
+.hero .fig{animation:respirer 8s ease-in-out 3s infinite}
+.disc{animation:onde 12s ease-in-out infinite}
+.hero h1{animation:devoiler 1.3s cubic-bezier(.5,0,.2,1) .3s backwards}
+.hero .lead,.hero .it,.hero .btn{animation:monter .9s ease-out .8s backwards}.hero .it{animation-delay:1s}.hero .btn{animation-delay:1.2s}
+.rule.attend::before,.rule.attend::after{transform:scaleX(0)}.attend .bar{clip-path:inset(0 100% 0 0)}.attend .st svg{opacity:0}
+.rule.vu::before,.rule.vu::after{animation:etirer 1.1s cubic-bezier(.3,0,.1,1) backwards}.rule.vu::before{transform-origin:100% 50%}.rule.vu::after{transform-origin:0 50%}
+.vu .bar{animation:devoiler 1.2s cubic-bezier(.4,0,.1,1) backwards}
+.vu .st svg{animation:tampon .55s ease-out calc(var(--i)*.13s) backwards}
+.vu .monte{animation:glisser .9s cubic-bezier(.2,.7,.2,1) backwards}
+.vu .arc{animation:etendre 1.4s cubic-bezier(.2,.7,.2,1) backwards}@keyframes etendre{from{transform:scale(.5)}}
+#heures button{animation:monter .35s ease-out calc(var(--i,0)*.025s) backwards}#qui:not([hidden]),#fiche:not([hidden]){animation:monter .5s ease-out}
+.btn{transition:background .2s,transform .2s}.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.97)}
+#jours button,#heures button{transition:background .2s,color .2s}
+}
+#adm{max-width:760px;margin:auto;padding:24px 16px 80px}
+#adm h2{font-size:28px;margin-bottom:8px}#adm h3{font:700 17px/1.4 Lato,Arial,sans-serif;margin:20px 0 4px}#adm h3::first-letter{text-transform:uppercase}
+#adm .boite{display:block;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;margin:16px 0}
+#adm .entree{max-width:420px;margin:40px auto}
+#adm label{display:block;margin:14px 0;font-weight:700;font-size:15px}
+#adm input,#adm select{display:block;width:100%;min-height:48px;margin-top:5px;padding:8px 12px;border:1px solid #c9a5ab;border-radius:10px;background:#fff;color:var(--ink);font:16px Lato,Arial,sans-serif}
+#adm .duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:end}
+#adm fieldset{border:0;border-top:1px solid var(--line);margin:0;padding:12px 0;display:grid;grid-template-columns:1fr 1fr;gap:8px 16px}
+#adm legend{font-weight:700;float:left;grid-column:1/-1;padding:0}
+#adm fieldset span{display:flex;align-items:center;gap:6px}#adm fieldset input{margin:0;padding:8px 6px}
+#adm button:not(.btn){min-height:44px;padding:8px 18px;border:1.5px solid var(--plum);border-radius:99px;background:var(--plum);color:#fff;font:700 15px Lato,Arial,sans-serif;cursor:pointer}
+#adm button.clair:not(.btn){background:#fff;color:var(--plum)}
+#adm .btn{border:0;font:700 16px Lato,Arial,sans-serif;cursor:pointer;margin-top:8px}
+#adm .ong{display:flex;gap:8px;flex-wrap:wrap}#adm .ong button[aria-pressed=false]{background:transparent;color:var(--plum)}
+#adm .rdv{display:grid;grid-template-columns:58px 1fr;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+#adm .hh b{display:block;font-size:19px;color:var(--plum)}#adm .rdv.annule{opacity:.75}
+#adm em{font-style:normal;font-size:14px;background:#f3dfb4;border-radius:99px;padding:2px 10px;margin-left:4px}
+#adm .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}#adm .lig{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+#adm summary{cursor:pointer;font-weight:700;min-height:32px}
+#adm .bien:not(:empty),#adm .mal:not(:empty){padding:12px 16px;border-radius:12px;margin-top:14px;background:#e9f3e6;color:#254d20}#adm .mal:not(:empty){background:#fbe0de;color:#7a1f1f}
+@media(max-width:480px){#adm fieldset{grid-template-columns:1fr}}
+.demo{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 18px;background:#4d3139;color:#fff;padding:6px 16px;font-size:15px;text-align:center}.demo a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-underline-offset:4px}
+.gestion main:not(#adm),.gestion>header,.gestion>footer{display:none}</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="em" viewBox="300 880 720 950"><path class="o" d="M831.2 1565.6C831.5 1565.4 833.2 1564.2 835.0 1563.1C836.8 1562.0 838.5 1560.8 838.9 1560.5C839.2 1560.2 839.6 1560.0 839.7 1560.0C840.0 1560.0 852.2 1551.8 857.9 1547.7C886.7 1527.4 918.1 1495.4 939.3 1464.8C940.6 1462.8 942.4 1460.2 943.2 1459.0C949.4 1450.1 959.4 1432.9 965.3 1420.8C967.4 1416.6 969.3 1412.8 969.5 1412.4C969.9 1411.6 971.4 1408.5 976.5 1396.8C977.1 1395.4 979.3 1389.6 981.1 1384.8C983.3 1379.0 988.4 1363.3 989.6 1359.2C992.1 1349.8 993.6 1344.1 994.0 1342.1C994.3 1340.9 994.7 1339.0 995.0 1337.9C995.3 1336.8 995.8 1334.7 996.0 1333.3C996.3 1331.9 996.7 1329.6 997.0 1328.2C997.3 1326.9 998.0 1323.2 998.5 1320.0C999.4 1314.8 999.9 1311.4 1001.5 1299.2C1002.0 1295.1 1002.7 1286.9 1003.5 1274.1C1005.0 1250.9 1002.1 1212.3 997.0 1188.8C996.7 1187.4 996.3 1185.0 996.0 1183.5C995.8 1182.0 995.5 1180.4 995.3 1180.0C995.1 1179.6 994.7 1177.8 994.3 1176.0C991.9 1165.1 984.9 1141.4 982.3 1135.2C981.9 1134.4 981.5 1133.2 981.3 1132.5C981.1 1131.8 980.5 1130.3 980.0 1129.1C979.4 1128.0 979.0 1126.7 979.0 1126.3C979.0 1125.9 978.8 1125.4 978.6 1125.3C978.3 1125.1 978.0 1124.4 977.8 1123.6C977.6 1122.9 977.0 1121.4 976.5 1120.3C976.0 1119.2 975.0 1116.8 974.3 1115.0C951.0 1060.1 909.0 1006.7 862.0 972.2C860.5 971.1 858.0 969.3 856.5 968.1C842.6 957.8 814.0 941.2 799.0 934.8C797.8 934.3 795.6 933.3 794.2 932.7C786.7 929.3 773.9 924.5 765.2 921.7C762.2 920.7 759.4 919.8 759.0 919.6C757.4 919.0 745.1 915.6 740.2 914.4C732.8 912.6 728.0 911.6 713.5 908.9C707.2 907.8 692.8 906.1 683.5 905.5C645.9 903.0 610.2 906.4 573.2 916.1C571.0 916.6 568.8 917.3 568.2 917.5C567.7 917.7 566.1 918.2 564.8 918.5C563.4 918.8 561.8 919.3 561.2 919.5C560.7 919.7 558.0 920.6 555.2 921.5C552.5 922.4 549.8 923.3 549.2 923.5C548.7 923.8 547.2 924.3 545.8 924.7C541.8 926.1 530.9 930.5 521.5 934.6C514.7 937.6 499.3 945.5 492.8 949.4C491.1 950.3 489.1 951.5 488.2 952.0C483.6 954.7 480.8 956.5 472.5 962.1C461.1 969.8 462.2 969.0 456.0 973.7C431.5 992.3 406.5 1017.4 388.9 1041.0C386.1 1044.7 383.2 1048.5 382.5 1049.5C379.6 1053.3 371.9 1065.1 368.0 1071.8C365.7 1075.6 363.5 1079.3 363.1 1080.0C360.9 1083.5 352.4 1100.0 349.9 1105.8C345.7 1114.9 345.0 1116.5 345.0 1116.8C345.0 1116.9 344.5 1118.2 343.8 1119.6C343.1 1121.1 342.4 1122.9 342.2 1123.6C342.0 1124.4 341.7 1125.1 341.4 1125.3C341.2 1125.4 341.0 1125.9 341.0 1126.3C341.0 1126.7 340.6 1128.0 340.0 1129.1C339.5 1130.3 338.9 1131.8 338.7 1132.5C338.5 1133.2 338.1 1134.4 337.7 1135.2C336.1 1139.1 332.6 1150.1 329.7 1160.5C326.5 1172.1 325.4 1176.8 323.5 1186.1C323.2 1187.4 322.8 1189.6 322.5 1190.9C319.1 1207.0 316.0 1239.4 316.0 1257.6C316.0 1266.1 317.1 1286.7 318.1 1294.8C318.3 1297.2 318.8 1301.0 319.0 1303.2C319.7 1309.9 321.4 1320.9 322.5 1326.1C323.7 1331.7 324.0 1333.5 324.8 1337.0C326.2 1343.4 326.4 1344.1 327.7 1349.1C328.9 1353.9 331.6 1363.2 332.6 1366.5C333.8 1370.3 335.1 1374.3 335.5 1375.2C335.7 1375.8 336.6 1378.3 337.5 1380.8C339.1 1385.3 342.7 1394.9 343.5 1396.8C351.5 1415.1 356.6 1425.3 363.6 1437.8C367.1 1443.9 374.1 1455.1 377.0 1459.2C377.9 1460.6 379.2 1462.5 379.8 1463.5C380.5 1464.5 381.2 1465.5 381.4 1465.8C381.6 1466.0 383.2 1468.3 385.0 1470.8C401.5 1493.8 425.7 1519.1 448.8 1537.6C458.0 1545.0 479.2 1560.0 480.3 1560.0C480.5 1560.0 484.6 1562.7 485.5 1563.3C485.6 1563.4 485.5 1563.6 485.4 1563.8C485.1 1564.0 483.2 1563.2 482.5 1562.5C482.4 1562.4 481.7 1561.9 481.1 1561.6C480.4 1561.2 479.1 1560.5 478.2 1560.0C476.4 1559.0 471.9 1556.1 468.8 1554.0C467.8 1553.3 466.4 1552.4 465.8 1552.0C460.1 1548.4 445.1 1537.2 436.5 1530.1C403.6 1502.7 372.5 1465.3 352.8 1429.3C347.1 1419.0 341.1 1406.9 337.6 1399.0C335.6 1394.5 332.1 1386.2 331.0 1383.2C330.4 1381.6 329.3 1378.7 328.6 1376.8C327.8 1374.8 326.2 1370.2 325.0 1366.5C323.8 1362.8 322.7 1359.3 322.4 1358.8C322.2 1358.2 321.6 1356.4 321.2 1354.8C320.7 1353.1 320.0 1350.3 319.5 1348.5C317.3 1340.6 315.3 1333.1 315.0 1331.2C314.8 1330.2 313.9 1325.8 313.0 1321.5C312.1 1317.2 311.2 1312.4 311.0 1310.8C310.8 1309.1 310.2 1305.6 309.8 1303.0C309.0 1297.7 307.6 1286.6 307.0 1279.5C305.6 1265.3 305.9 1225.8 307.5 1213.2C309.9 1194.5 310.7 1189.0 312.4 1180.0C314.1 1171.3 316.1 1162.3 316.6 1161.4C316.8 1160.9 317.0 1160.1 317.0 1159.4C317.0 1158.8 317.4 1156.8 318.0 1155.0C318.5 1153.2 319.8 1148.9 320.8 1145.5C323.7 1135.6 324.3 1133.6 326.2 1128.0C328.4 1121.7 329.9 1117.8 330.8 1115.8C331.1 1114.9 332.5 1111.4 333.9 1108.0C341.0 1090.3 352.0 1069.2 363.9 1050.5C367.9 1044.3 369.4 1042.1 375.7 1033.3C400.9 997.9 440.3 961.3 477.0 939.1C480.1 937.3 490.6 931.1 494.0 929.3C497.2 927.5 516.3 918.0 516.7 918.0C516.8 918.0 518.8 917.1 521.1 916.1C523.4 915.0 528.3 913.0 532.0 911.5C535.7 910.1 539.2 908.8 539.8 908.5C540.3 908.3 541.5 907.8 542.5 907.5C543.5 907.2 544.7 906.7 545.2 906.5C545.8 906.3 547.1 905.8 548.2 905.5C549.4 905.2 550.7 904.7 551.2 904.5C552.2 904.1 559.3 901.9 566.2 900.0C568.2 899.4 570.4 898.8 571.2 898.5C572.1 898.3 573.8 897.9 575.0 897.6C576.2 897.3 579.0 896.6 581.2 896.1C585.0 895.2 593.1 893.5 598.8 892.5C604.7 891.4 607.3 891.0 618.2 889.5C620.2 889.3 624.9 888.8 628.8 888.5C632.6 888.2 638.3 887.7 641.4 887.5C648.0 886.9 673.4 886.9 679.2 887.5C681.5 887.7 686.7 888.2 691.0 888.5C695.3 888.8 700.1 889.2 701.8 889.5C703.4 889.7 706.7 890.2 709.0 890.5C713.3 891.1 716.6 891.6 721.2 892.5C729.5 894.0 735.2 895.2 738.5 896.0C740.6 896.5 743.4 897.2 744.8 897.5C746.1 897.8 747.9 898.3 748.8 898.5C749.6 898.8 751.8 899.4 753.8 900.0C760.7 901.9 767.8 904.1 768.8 904.5C769.3 904.7 770.6 905.2 771.8 905.5C775.7 906.6 794.0 913.8 799.4 916.3C801.4 917.2 803.2 918.0 803.3 918.0C803.8 918.0 822.9 927.5 827.0 929.8C832.5 932.8 832.8 933.0 843.0 939.1C846.8 941.4 863.0 952.3 866.6 955.1C900.1 980.3 925.5 1006.4 949.3 1040.2C953.8 1046.7 965.0 1064.5 965.0 1065.3C965.0 1065.4 965.5 1066.4 966.2 1067.4C970.6 1074.2 981.4 1096.2 986.1 1108.0C987.5 1111.4 988.9 1114.9 989.2 1115.8C992.5 1123.3 999.0 1143.4 1002.0 1155.5C1002.6 1157.8 1003.4 1160.9 1003.8 1162.2C1004.4 1164.5 1006.2 1172.5 1006.8 1176.0C1009.0 1187.2 1010.5 1197.0 1011.5 1205.2C1011.8 1207.7 1012.2 1211.4 1012.5 1213.5C1014.1 1226.1 1014.4 1265.4 1013.1 1279.2C1012.3 1287.0 1011.0 1298.1 1010.2 1303.0C1009.8 1305.6 1009.2 1309.2 1009.0 1311.0C1008.8 1312.8 1008.4 1314.6 1008.3 1315.0C1008.1 1315.4 1007.7 1317.5 1007.3 1319.8C1006.3 1325.3 1004.6 1333.3 1003.8 1336.2C1003.4 1337.6 1002.6 1340.7 1002.0 1343.0C1000.6 1348.4 999.2 1353.5 998.0 1357.0C997.5 1358.5 996.9 1360.8 996.5 1362.0C996.2 1363.2 995.7 1364.6 995.5 1365.1C995.2 1365.6 995.0 1366.2 995.0 1366.5C995.0 1366.9 991.4 1377.0 988.9 1383.5C987.8 1386.3 984.2 1394.9 982.4 1399.0C980.1 1404.3 973.1 1418.5 970.6 1423.1C969.7 1424.7 968.4 1427.2 967.6 1428.6C948.2 1464.6 916.8 1502.4 883.1 1530.4C870.6 1540.7 851.0 1554.8 841.9 1559.9C838.3 1561.9 837.8 1562.3 837.1 1562.9C836.7 1563.2 835.9 1563.6 835.2 1563.8C834.5 1564.0 834.0 1564.3 834.0 1564.5C834.0 1564.7 833.6 1565.0 833.1 1565.2C832.6 1565.4 831.9 1565.6 831.5 1565.8C831.0 1566.0 830.9 1566.0 831.2 1565.6Z"/><path class="r" d="M642.5 1823.2C639.8 1821.6 634.3 1817.7 623.6 1809.9C598.0 1791.0 574.7 1766.4 561.0 1744.0C557.5 1738.2 551.9 1727.6 550.4 1723.8C549.9 1722.4 549.1 1720.6 548.8 1719.8C547.9 1717.9 545.6 1711.3 545.0 1709.2C544.7 1708.4 544.1 1706.1 543.5 1704.0C542.1 1699.2 541.4 1695.7 540.0 1687.7C538.6 1680.1 538.3 1655.7 539.4 1649.4C539.7 1647.5 540.2 1644.5 540.5 1642.6C541.3 1637.8 542.4 1632.7 543.2 1629.4C543.7 1627.8 544.3 1625.2 544.8 1623.6C545.9 1619.4 550.0 1607.3 550.5 1606.8C550.8 1606.5 551.0 1606.0 551.0 1605.7C551.0 1605.3 551.7 1603.6 552.5 1601.7C553.3 1599.9 554.0 1598.3 554.0 1598.2C554.0 1597.5 562.1 1581.4 564.5 1577.2C565.9 1574.8 567.6 1572.0 568.1 1571.0C579.5 1551.0 602.3 1522.8 624.9 1500.6C641.4 1484.4 653.7 1473.8 680.8 1452.5C716.6 1424.4 744.2 1396.0 757.6 1373.4C760.5 1368.4 761.2 1367.2 763.3 1362.9C773.2 1343.0 775.8 1322.7 770.9 1302.8C770.4 1300.5 769.8 1298.3 769.5 1297.8C769.3 1297.2 768.8 1295.8 768.5 1294.8C768.2 1293.7 767.5 1291.8 767.0 1290.6C766.4 1289.5 766.0 1288.4 766.0 1288.3C766.0 1287.7 761.6 1279.0 759.5 1275.2C751.9 1262.1 738.6 1244.5 725.5 1230.2C724.0 1228.6 721.7 1226.1 720.5 1224.7C716.1 1219.9 709.9 1213.4 684.2 1186.5C668.6 1170.2 661.9 1159.1 661.1 1148.0C660.2 1134.7 667.4 1124.7 693.2 1103.2C700.7 1097.0 711.0 1086.9 714.4 1082.2C733.6 1056.3 722.7 1020.2 692.8 1010.7C670.6 1003.7 647.3 1013.4 631.1 1036.4C627.7 1041.2 622.6 1052.3 620.3 1060.0C615.7 1074.9 613.2 1096.9 614.4 1111.1C615.4 1121.8 615.0 1134.5 613.5 1142.2C613.3 1143.6 612.8 1146.3 612.5 1148.2C608.9 1169.3 598.7 1189.7 577.3 1218.7C574.0 1223.1 570.4 1228.0 569.3 1229.6C568.2 1231.1 565.7 1234.6 563.8 1237.3C551.5 1254.6 545.3 1267.4 541.9 1282.7C540.6 1288.5 540.2 1308.2 541.3 1312.5C541.7 1313.7 542.2 1316.1 542.5 1317.8C543.5 1323.2 547.6 1335.8 550.1 1341.5C551.9 1345.5 558.5 1358.7 559.8 1361.0C560.5 1362.2 561.5 1363.9 562.0 1364.8C568.6 1376.4 582.2 1395.6 594.7 1410.9C597.4 1414.3 599.5 1417.2 599.3 1417.3C599.0 1417.7 572.9 1391.8 566.5 1384.6C542.9 1358.4 527.7 1336.1 521.5 1318.5C521.2 1317.5 520.7 1316.3 520.5 1315.8C520.2 1315.2 519.7 1313.4 519.2 1311.8C516.1 1300.3 515.5 1293.1 516.7 1285.0C519.0 1269.8 526.4 1255.2 539.0 1241.3C545.1 1234.4 547.6 1231.8 556.0 1223.0C577.4 1200.6 583.3 1193.6 591.7 1180.5C599.7 1168.1 606.5 1150.7 608.4 1138.0C610.1 1127.0 610.2 1125.8 609.9 1109.4C609.7 1100.2 609.8 1089.2 610.0 1084.8C610.4 1077.4 612.4 1063.5 613.4 1060.5C613.7 1059.8 614.2 1058.0 614.5 1056.5C618.8 1037.1 632.9 1016.0 648.2 1005.8C652.7 1002.8 660.6 998.9 663.3 998.2C664.1 998.0 665.0 997.7 665.2 997.5C665.5 997.3 667.1 996.8 668.8 996.5C670.4 996.2 672.8 995.7 674.0 995.3C677.0 994.6 690.6 994.6 693.5 995.3C694.7 995.7 697.2 996.2 698.9 996.5C700.6 996.9 702.1 997.3 702.3 997.6C702.4 997.8 702.9 998.0 703.4 998.0C703.9 998.0 706.5 999.1 709.1 1000.5C729.0 1010.5 740.0 1029.4 740.0 1053.6C740.0 1061.5 738.6 1070.1 736.5 1074.8C730.0 1089.4 725.6 1095.1 705.9 1114.1C687.2 1132.1 683.0 1138.5 683.0 1148.9C683.0 1159.4 687.4 1166.7 704.4 1184.1C745.9 1226.8 766.2 1253.4 778.2 1281.0C779.0 1282.8 780.0 1285.2 780.5 1286.2C782.3 1290.2 787.2 1305.9 788.0 1310.3C788.3 1311.6 788.8 1314.7 789.3 1317.0C790.5 1323.1 790.5 1347.4 789.4 1353.5C788.2 1359.5 787.1 1364.6 786.7 1365.5C786.5 1365.9 786.1 1367.5 785.7 1369.0C785.3 1370.5 784.8 1372.2 784.6 1372.8C784.3 1373.3 783.4 1375.8 782.5 1378.2C780.8 1383.1 775.5 1394.2 773.0 1398.2C772.2 1399.6 771.3 1401.1 771.1 1401.5C770.6 1402.8 764.0 1412.5 760.8 1416.8C746.0 1436.6 726.3 1455.5 696.7 1478.2C691.4 1482.3 670.3 1499.1 670.0 1499.5C669.9 1499.6 665.4 1503.4 660.1 1507.9C631.0 1532.6 608.5 1555.4 591.3 1577.8C589.2 1580.5 587.2 1583.1 586.8 1583.5C584.0 1587.1 574.8 1601.2 570.9 1608.0C569.0 1611.2 563.1 1623.2 562.0 1626.0C553.5 1647.4 551.0 1659.4 551.0 1678.5C551.0 1694.4 552.6 1704.0 557.7 1719.1C561.8 1731.2 570.5 1747.6 578.7 1758.8C590.5 1774.8 601.2 1786.5 618.8 1802.5C622.4 1805.9 632.9 1814.6 639.4 1819.7C646.0 1825.0 646.4 1825.4 642.5 1823.2Z"/></symbol><symbol id="fi" viewBox="500 980 310 850"><path d="M642.5 1823.2C639.8 1821.6 634.3 1817.7 623.6 1809.9C598.0 1791.0 574.7 1766.4 561.0 1744.0C557.5 1738.2 551.9 1727.6 550.4 1723.8C549.9 1722.4 549.1 1720.6 548.8 1719.8C547.9 1717.9 545.6 1711.3 545.0 1709.2C544.7 1708.4 544.1 1706.1 543.5 1704.0C542.1 1699.2 541.4 1695.7 540.0 1687.7C538.6 1680.1 538.3 1655.7 539.4 1649.4C539.7 1647.5 540.2 1644.5 540.5 1642.6C541.3 1637.8 542.4 1632.7 543.2 1629.4C543.7 1627.8 544.3 1625.2 544.8 1623.6C545.9 1619.4 550.0 1607.3 550.5 1606.8C550.8 1606.5 551.0 1606.0 551.0 1605.7C551.0 1605.3 551.7 1603.6 552.5 1601.7C553.3 1599.9 554.0 1598.3 554.0 1598.2C554.0 1597.5 562.1 1581.4 564.5 1577.2C565.9 1574.8 567.6 1572.0 568.1 1571.0C579.5 1551.0 602.3 1522.8 624.9 1500.6C641.4 1484.4 653.7 1473.8 680.8 1452.5C716.6 1424.4 744.2 1396.0 757.6 1373.4C760.5 1368.4 761.2 1367.2 763.3 1362.9C773.2 1343.0 775.8 1322.7 770.9 1302.8C770.4 1300.5 769.8 1298.3 769.5 1297.8C769.3 1297.2 768.8 1295.8 768.5 1294.8C768.2 1293.7 767.5 1291.8 767.0 1290.6C766.4 1289.5 766.0 1288.4 766.0 1288.3C766.0 1287.7 761.6 1279.0 759.5 1275.2C751.9 1262.1 738.6 1244.5 725.5 1230.2C724.0 1228.6 721.7 1226.1 720.5 1224.7C716.1 1219.9 709.9 1213.4 684.2 1186.5C668.6 1170.2 661.9 1159.1 661.1 1148.0C660.2 1134.7 667.4 1124.7 693.2 1103.2C700.7 1097.0 711.0 1086.9 714.4 1082.2C733.6 1056.3 722.7 1020.2 692.8 1010.7C670.6 1003.7 647.3 1013.4 631.1 1036.4C627.7 1041.2 622.6 1052.3 620.3 1060.0C615.7 1074.9 613.2 1096.9 614.4 1111.1C615.4 1121.8 615.0 1134.5 613.5 1142.2C613.3 1143.6 612.8 1146.3 612.5 1148.2C608.9 1169.3 598.7 1189.7 577.3 1218.7C574.0 1223.1 570.4 1228.0 569.3 1229.6C568.2 1231.1 565.7 1234.6 563.8 1237.3C551.5 1254.6 545.3 1267.4 541.9 1282.7C540.6 1288.5 540.2 1308.2 541.3 1312.5C541.7 1313.7 542.2 1316.1 542.5 1317.8C543.5 1323.2 547.6 1335.8 550.1 1341.5C551.9 1345.5 558.5 1358.7 559.8 1361.0C560.5 1362.2 561.5 1363.9 562.0 1364.8C568.6 1376.4 582.2 1395.6 594.7 1410.9C597.4 1414.3 599.5 1417.2 599.3 1417.3C599.0 1417.7 572.9 1391.8 566.5 1384.6C542.9 1358.4 527.7 1336.1 521.5 1318.5C521.2 1317.5 520.7 1316.3 520.5 1315.8C520.2 1315.2 519.7 1313.4 519.2 1311.8C516.1 1300.3 515.5 1293.1 516.7 1285.0C519.0 1269.8 526.4 1255.2 539.0 1241.3C545.1 1234.4 547.6 1231.8 556.0 1223.0C577.4 1200.6 583.3 1193.6 591.7 1180.5C599.7 1168.1 606.5 1150.7 608.4 1138.0C610.1 1127.0 610.2 1125.8 609.9 1109.4C609.7 1100.2 609.8 1089.2 610.0 1084.8C610.4 1077.4 612.4 1063.5 613.4 1060.5C613.7 1059.8 614.2 1058.0 614.5 1056.5C618.8 1037.1 632.9 1016.0 648.2 1005.8C652.7 1002.8 660.6 998.9 663.3 998.2C664.1 998.0 665.0 997.7 665.2 997.5C665.5 997.3 667.1 996.8 668.8 996.5C670.4 996.2 672.8 995.7 674.0 995.3C677.0 994.6 690.6 994.6 693.5 995.3C694.7 995.7 697.2 996.2 698.9 996.5C700.6 996.9 702.1 997.3 702.3 997.6C702.4 997.8 702.9 998.0 703.4 998.0C703.9 998.0 706.5 999.1 709.1 1000.5C729.0 1010.5 740.0 1029.4 740.0 1053.6C740.0 1061.5 738.6 1070.1 736.5 1074.8C730.0 1089.4 725.6 1095.1 705.9 1114.1C687.2 1132.1 683.0 1138.5 683.0 1148.9C683.0 1159.4 687.4 1166.7 704.4 1184.1C745.9 1226.8 766.2 1253.4 778.2 1281.0C779.0 1282.8 780.0 1285.2 780.5 1286.2C782.3 1290.2 787.2 1305.9 788.0 1310.3C788.3 1311.6 788.8 1314.7 789.3 1317.0C790.5 1323.1 790.5 1347.4 789.4 1353.5C788.2 1359.5 787.1 1364.6 786.7 1365.5C786.5 1365.9 786.1 1367.5 785.7 1369.0C785.3 1370.5 784.8 1372.2 784.6 1372.8C784.3 1373.3 783.4 1375.8 782.5 1378.2C780.8 1383.1 775.5 1394.2 773.0 1398.2C772.2 1399.6 771.3 1401.1 771.1 1401.5C770.6 1402.8 764.0 1412.5 760.8 1416.8C746.0 1436.6 726.3 1455.5 696.7 1478.2C691.4 1482.3 670.3 1499.1 670.0 1499.5C669.9 1499.6 665.4 1503.4 660.1 1507.9C631.0 1532.6 608.5 1555.4 591.3 1577.8C589.2 1580.5 587.2 1583.1 586.8 1583.5C584.0 1587.1 574.8 1601.2 570.9 1608.0C569.0 1611.2 563.1 1623.2 562.0 1626.0C553.5 1647.4 551.0 1659.4 551.0 1678.5C551.0 1694.4 552.6 1704.0 557.7 1719.1C561.8 1731.2 570.5 1747.6 578.7 1758.8C590.5 1774.8 601.2 1786.5 618.8 1802.5C622.4 1805.9 632.9 1814.6 639.4 1819.7C646.0 1825.0 646.4 1825.4 642.5 1823.2Z"/></symbol><symbol id="wm" viewBox="196 1852 946 134"><path d="M418.4 1982.1C417.9 1982.0 416.6 1980.2 415.4 1977.8C413.5 1974.0 411.1 1969.5 408.0 1963.8C407.3 1962.4 405.2 1958.5 403.5 1955.2C400.0 1948.6 397.9 1944.5 391.7 1933.0C389.5 1928.7 386.5 1923.0 385.0 1920.2C383.6 1917.5 381.5 1913.6 380.4 1911.6C376.4 1904.1 372.1 1895.9 367.3 1886.8C364.0 1880.6 364.0 1880.6 364.0 1886.3C364.0 1889.0 363.7 1896.9 363.3 1903.8C362.9 1910.6 362.3 1922.2 362.0 1929.5C361.7 1936.8 361.3 1946.2 361.0 1950.5C360.0 1966.6 360.4 1969.8 363.7 1973.4C365.7 1975.6 367.9 1976.6 372.5 1977.2C375.8 1977.7 376.3 1977.9 376.4 1978.9C376.6 1980.0 376.6 1980.0 358.2 1980.0C339.9 1980.0 339.9 1980.0 340.1 1978.9C340.2 1977.9 340.7 1977.7 344.0 1977.2C350.7 1976.2 354.3 1973.2 355.2 1968.0C355.6 1965.9 356.3 1951.9 357.0 1934.8C357.3 1927.9 357.8 1916.0 358.3 1908.2C358.7 1900.5 359.1 1888.8 359.1 1882.2C359.2 1870.2 359.2 1870.2 357.9 1868.2C355.5 1864.7 351.0 1862.5 346.2 1862.5C345.1 1862.5 344.4 1862.2 344.0 1861.6C343.0 1859.6 344.1 1859.5 360.5 1859.6L376.2 1859.8 377.1 1861.5C378.2 1863.4 380.7 1868.1 384.0 1874.2C385.2 1876.5 387.1 1880.0 388.2 1882.2C389.4 1884.5 391.4 1888.2 392.6 1890.5C393.9 1892.8 395.8 1896.4 396.9 1898.5C400.3 1904.9 402.6 1909.3 409.3 1921.8C412.8 1928.3 416.7 1935.7 417.9 1938.0C419.2 1940.3 421.4 1944.5 422.8 1947.2C424.2 1950.0 425.6 1952.3 425.9 1952.4C426.1 1952.5 427.0 1951.1 427.7 1949.5C428.5 1947.8 430.6 1943.2 432.5 1939.3C435.4 1933.1 438.3 1927.0 444.1 1914.5C444.9 1912.7 446.6 1909.1 447.9 1906.5C450.3 1901.3 453.4 1894.9 455.4 1890.5C456.1 1889.0 457.6 1885.6 458.9 1883.0C461.4 1877.7 463.5 1873.1 466.8 1866.0C468.0 1863.4 469.2 1860.9 469.4 1860.5C470.1 1859.3 501.1 1859.1 502.0 1860.3C503.0 1861.5 501.9 1862.2 497.9 1862.8C493.5 1863.6 491.0 1865.2 489.4 1868.3C488.1 1871.1 488.1 1873.4 489.0 1891.5C489.2 1896.9 489.8 1908.7 490.2 1917.8C492.1 1958.7 492.7 1968.0 493.9 1970.4C496.0 1974.4 499.6 1976.7 504.7 1977.3C507.5 1977.6 508.9 1978.5 508.3 1979.5C508.0 1979.8 499.5 1980.0 481.9 1980.0C455.9 1980.0 455.9 1980.0 456.1 1978.9C456.2 1977.9 456.7 1977.7 459.8 1977.2C465.4 1976.3 468.3 1974.6 470.3 1970.9C471.5 1968.7 471.5 1956.6 470.0 1928.5C468.8 1904.1 468.0 1885.6 468.0 1882.4C468.0 1879.4 467.5 1879.4 466.3 1882.4C465.8 1883.7 463.9 1887.8 462.2 1891.4C460.4 1895.1 459.0 1898.2 459.0 1898.3C459.0 1898.4 457.6 1901.3 456.0 1904.8C454.4 1908.2 453.0 1911.1 453.0 1911.2C453.0 1911.3 452.0 1913.6 450.8 1916.2C449.5 1918.8 447.5 1923.2 446.2 1925.8C445.0 1928.4 444.0 1930.7 444.0 1930.8C444.0 1930.9 442.6 1933.8 441.0 1937.2C439.4 1940.7 438.0 1943.6 438.0 1943.7C438.0 1943.8 437.0 1946.0 435.8 1948.6C430.5 1959.7 421.0 1980.6 421.0 1981.0C421.0 1981.7 419.4 1982.4 418.4 1982.1ZM999.2 1979.9C993.2 1979.8 987.5 1979.4 986.5 1979.1C985.5 1978.8 983.9 1978.3 982.8 1978.0C980.2 1977.2 974.8 1974.5 972.5 1972.8C967.3 1968.9 964.4 1965.2 950.3 1944.0L936.0 1922.5 931.2 1922.5L926.5 1922.5 926.6 1945.9C926.7 1967.5 926.8 1969.4 927.7 1970.9C929.7 1974.6 932.5 1976.4 938.0 1977.2C941.3 1977.7 941.8 1977.9 941.9 1978.9C942.1 1980.0 942.1 1980.0 916.1 1980.0C898.5 1980.0 890.0 1979.8 889.7 1979.5C889.2 1978.6 890.5 1977.5 892.0 1977.5C896.7 1977.5 902.1 1974.8 904.0 1971.4C905.2 1969.2 905.2 1969.2 905.2 1920.0C905.2 1870.7 905.2 1870.7 903.7 1868.2C901.8 1865.1 898.2 1863.1 893.6 1862.7C890.2 1862.3 889.0 1861.5 890.0 1860.2C890.8 1859.3 935.3 1859.2 947.4 1860.0C972.1 1861.8 987.9 1873.7 988.0 1890.5C988.0 1904.1 977.5 1915.3 960.9 1919.3C958.7 1919.8 957.0 1920.4 957.0 1920.6C957.0 1921.1 973.7 1944.5 977.9 1950.0C993.8 1970.5 1007.9 1980.1 1016.5 1976.1C1022.4 1973.3 1029.2 1963.2 1033.8 1950.3C1034.2 1949.3 1034.8 1947.8 1035.2 1947.1C1035.6 1946.4 1037.9 1941.2 1040.3 1935.8C1042.7 1930.2 1045.4 1924.1 1046.3 1922.1C1047.2 1920.1 1048.0 1918.3 1048.0 1918.2C1048.0 1918.1 1048.5 1916.8 1049.2 1915.4C1049.8 1913.9 1052.5 1908.0 1055.0 1902.2C1061.1 1888.4 1061.5 1887.6 1062.4 1885.5C1062.8 1884.5 1063.5 1882.8 1064.0 1881.8C1064.5 1880.7 1066.2 1876.8 1067.8 1873.2C1073.0 1861.2 1073.6 1860.0 1074.6 1859.7C1075.2 1859.5 1075.8 1859.6 1076.0 1859.8C1076.5 1860.3 1080.2 1868.8 1088.1 1887.2C1091.4 1895.0 1095.9 1905.4 1098.1 1910.5C1100.3 1915.6 1102.4 1920.4 1102.7 1921.2C1103.3 1922.5 1104.5 1925.4 1107.7 1932.8C1108.1 1933.6 1109.4 1936.7 1110.7 1939.8C1112.0 1942.8 1113.4 1945.9 1113.7 1946.8C1115.1 1949.7 1119.4 1959.8 1120.5 1962.4C1123.8 1971.0 1128.1 1975.4 1134.4 1977.0C1137.1 1977.7 1137.8 1978.1 1137.9 1978.9C1138.1 1980.0 1138.1 1980.0 1112.9 1979.9C1089.6 1979.8 1087.8 1979.7 1087.6 1978.9C1087.4 1978.0 1087.4 1978.0 1093.5 1977.0C1096.8 1976.4 1097.5 1976.1 1099.1 1974.5C1102.0 1971.7 1101.7 1968.2 1098.0 1960.1C1097.4 1959.0 1097.0 1957.7 1097.0 1957.4C1097.0 1957.0 1096.8 1956.5 1096.6 1956.2C1096.3 1956.0 1095.5 1954.3 1094.8 1952.5C1094.1 1950.7 1092.6 1947.3 1091.7 1944.8C1089.6 1939.7 1089.4 1939.5 1080.7 1937.1C1068.0 1933.6 1053.4 1936.3 1043.2 1943.9C1040.2 1946.2 1039.1 1948.5 1034.1 1962.8C1031.1 1971.4 1034.0 1976.4 1042.4 1977.3C1045.4 1977.6 1047.1 1978.6 1046.2 1979.5C1045.6 1980.0 1013.5 1980.3 999.2 1979.9ZM199.7 1979.2C199.3 1978.2 200.1 1977.7 202.6 1977.3C210.6 1976.0 215.0 1970.6 223.3 1951.8C226.2 1945.2 229.0 1938.8 229.5 1937.8C230.0 1936.7 231.0 1934.3 231.8 1932.5C232.5 1930.8 234.7 1925.8 236.6 1921.5C239.8 1914.3 240.4 1912.9 242.2 1908.8C242.6 1907.9 243.3 1906.2 243.9 1905.0C244.4 1903.8 246.9 1898.2 249.3 1892.8C259.3 1869.7 263.6 1860.3 264.1 1859.9C265.8 1858.8 266.3 1859.5 271.3 1871.2C272.6 1874.3 274.0 1877.7 274.5 1878.8C275.0 1879.8 276.4 1883.2 277.7 1886.2C279.0 1889.3 280.4 1892.4 280.8 1893.2C281.2 1894.1 282.6 1897.5 284.0 1900.8C285.4 1904.0 286.9 1907.5 287.3 1908.5C287.7 1909.4 290.1 1914.9 292.6 1920.7C295.0 1926.5 297.4 1931.9 297.8 1932.8C298.5 1934.4 299.6 1936.8 306.6 1953.2C313.6 1969.7 314.5 1971.1 319.1 1974.6C320.7 1975.8 322.6 1976.7 324.8 1977.2C328.5 1978.0 328.7 1978.2 328.3 1979.2C327.9 1980.3 277.8 1980.2 277.8 1979.1C277.8 1978.1 278.7 1977.7 282.9 1977.0C292.5 1975.6 293.1 1972.2 286.8 1957.0C284.7 1951.9 282.5 1946.6 281.9 1945.2C280.0 1940.4 279.8 1940.3 276.8 1939.1C267.8 1935.5 255.8 1934.6 247.8 1936.9C239.6 1939.3 229.5 1945.5 229.5 1948.1C229.5 1948.4 229.0 1950.0 228.3 1951.7C222.2 1967.3 221.7 1970.4 224.6 1973.8C226.5 1975.9 228.8 1976.9 232.6 1977.3C235.5 1977.6 236.9 1978.5 236.3 1979.5C235.7 1980.4 200.0 1980.2 199.7 1979.2ZM513.7 1979.3C513.3 1978.2 513.9 1977.5 515.3 1977.5C522.2 1977.5 529.2 1970.4 534.8 1957.5C536.6 1953.3 538.0 1950.1 539.3 1947.2C539.6 1946.4 541.7 1941.8 543.8 1937.0C545.9 1932.2 548.2 1926.8 549.0 1925.1C549.8 1923.4 550.5 1921.8 550.5 1921.7C550.5 1921.5 551.1 1920.2 551.8 1918.6C553.7 1914.4 554.6 1912.5 558.3 1904.0C560.1 1899.7 562.4 1894.6 563.3 1892.6C564.2 1890.6 565.0 1888.8 565.0 1888.7C565.0 1888.6 567.7 1882.4 571.0 1875.0C574.3 1867.6 577.0 1861.3 577.0 1861.0C577.0 1860.3 578.9 1859.4 579.7 1859.7C580.2 1859.9 581.6 1862.9 586.5 1874.2C587.0 1875.3 588.4 1878.7 589.8 1881.8C591.1 1884.8 592.5 1888.2 593.0 1889.2C593.5 1890.3 594.2 1892.0 594.6 1893.0C595.1 1894.0 597.5 1899.6 600.0 1905.5C602.5 1911.4 605.0 1917.2 605.5 1918.2C606.0 1919.3 607.4 1922.7 608.7 1925.8C610.0 1928.8 611.3 1931.7 611.5 1932.2C613.1 1935.7 621.1 1954.4 623.6 1960.2C628.3 1971.5 632.0 1975.6 638.8 1977.2C642.5 1978.0 642.7 1978.2 642.3 1979.2C642.1 1979.9 639.1 1980.0 616.7 1980.0C591.4 1980.0 591.4 1980.0 591.6 1978.9C591.7 1977.9 592.1 1977.7 594.6 1977.4C599.5 1976.9 601.9 1976.0 603.6 1974.1C606.4 1970.8 606.1 1969.4 595.9 1945.2C594.0 1940.6 593.8 1940.4 591.2 1939.2C577.3 1933.1 559.1 1935.0 547.2 1943.9C544.5 1945.9 543.8 1947.1 541.6 1953.2C540.8 1955.5 539.4 1959.1 538.6 1961.5C534.9 1971.3 537.4 1976.2 546.6 1977.4C549.3 1977.7 549.8 1977.9 549.9 1978.9C550.1 1980.0 550.1 1980.0 532.0 1980.0C516.7 1980.0 513.9 1979.9 513.7 1979.3ZM671.7 1979.3C671.2 1978.0 672.0 1977.5 674.2 1977.5C680.8 1977.5 686.3 1974.6 688.4 1970.1C689.8 1967.2 689.8 1967.2 689.8 1915.8L689.8 1864.2 678.8 1864.1C665.5 1863.9 660.7 1864.6 656.1 1867.3C650.4 1870.7 646.2 1877.7 644.8 1886.0C644.4 1888.2 643.3 1889.1 642.3 1887.9C641.8 1887.4 641.8 1886.0 642.0 1882.2C643.2 1866.2 643.7 1860.7 644.1 1860.1C644.5 1859.6 656.5 1859.5 701.0 1859.5C745.5 1859.5 757.5 1859.6 757.9 1860.1C758.2 1860.5 758.7 1864.5 759.0 1869.0C759.3 1873.5 759.7 1879.5 760.0 1882.2C760.3 1886.1 760.3 1887.4 759.8 1887.9C758.8 1888.9 757.6 1888.1 757.3 1886.1C755.9 1878.3 751.8 1871.1 746.6 1867.7C742.2 1864.7 737.2 1864.0 723.7 1864.1L712.5 1864.2 712.5 1916.0C712.5 1967.8 712.5 1967.8 713.8 1970.4C715.9 1974.7 719.7 1976.7 727.0 1977.4C729.8 1977.7 730.2 1977.9 730.2 1978.8C730.2 1979.7 729.9 1979.8 701.1 1979.9C675.9 1980.0 671.9 1979.9 671.7 1979.3ZM773.7 1979.5C773.1 1978.5 774.6 1977.6 777.5 1977.3C783.0 1976.7 787.8 1973.4 788.9 1969.6C789.1 1968.9 789.2 1946.3 789.2 1919.5C789.2 1870.7 789.2 1870.7 787.7 1868.2C785.8 1865.1 782.2 1863.1 777.6 1862.7C774.2 1862.3 773.0 1861.5 774.0 1860.2C775.1 1859.0 863.3 1859.1 864.0 1860.4C865.0 1862.4 866.4 1885.7 865.5 1886.2C864.6 1886.8 863.5 1885.8 863.2 1884.1C862.2 1878.0 857.8 1870.8 853.4 1867.9C848.3 1864.6 846.2 1864.3 827.4 1864.1L810.5 1863.9 810.5 1889.8L810.5 1915.6 824.1 1915.4C838.8 1915.2 839.3 1915.2 842.8 1912.1C845.4 1909.9 847.5 1904.6 847.5 1900.2C847.5 1898.4 848.5 1897.3 849.7 1897.8C850.9 1898.3 850.9 1937.0 849.8 1938.0C848.7 1938.9 847.5 1937.8 847.5 1935.8C847.5 1930.0 844.6 1924.6 840.4 1922.2C837.8 1920.8 837.8 1920.8 824.1 1920.6L810.5 1920.4 810.6 1944.3C810.8 1968.2 810.8 1968.2 812.2 1970.6C813.2 1972.3 814.2 1973.3 816.1 1974.2C818.7 1975.5 818.7 1975.5 832.4 1975.5C843.1 1975.5 846.8 1975.3 849.2 1974.7C859.9 1972.0 865.6 1965.9 871.5 1950.6C871.8 1949.9 872.4 1949.5 873.0 1949.5C874.0 1949.5 874.1 1949.7 873.9 1951.6C873.7 1953.9 870.5 1970.0 869.1 1976.0L868.2 1979.8 821.1 1979.9C788.7 1980.0 774.0 1979.8 773.7 1979.5ZM235.6 1937.2C247.2 1929.9 262.0 1928.6 273.9 1933.8C275.4 1934.5 276.7 1934.9 276.9 1934.8C277.1 1934.6 271.6 1921.7 267.2 1912.2C266.5 1910.8 266.0 1909.5 266.0 1909.4C266.0 1909.2 265.1 1907.2 264.1 1904.9C263.0 1902.6 260.9 1897.8 259.3 1894.1C257.7 1890.5 256.2 1887.5 256.0 1887.5C255.8 1887.5 253.0 1893.5 249.8 1900.9C246.5 1908.2 243.1 1915.9 242.2 1917.8C241.3 1919.8 239.9 1923.0 239.0 1925.1C238.1 1927.1 236.8 1930.0 236.1 1931.5C233.8 1936.6 233.0 1938.5 233.3 1938.5C233.4 1938.5 234.5 1937.9 235.6 1937.2ZM549.6 1937.2C561.3 1929.8 576.0 1928.6 588.2 1933.9C591.2 1935.3 591.4 1935.1 590.1 1932.3C589.5 1931.0 589.0 1929.9 589.0 1929.8C589.0 1929.7 588.2 1927.9 587.3 1925.9C586.4 1923.9 583.9 1918.3 581.8 1913.5C579.7 1908.7 577.6 1904.1 577.3 1903.2C576.2 1900.8 574.7 1897.5 572.5 1892.4C571.3 1889.7 570.2 1887.5 570.0 1887.5C569.7 1887.5 570.0 1886.9 558.0 1913.8C547.0 1938.6 547.0 1938.5 547.3 1938.5C547.4 1938.5 548.5 1937.9 549.6 1937.2ZM1045.0 1937.5C1047.3 1935.8 1054.5 1932.7 1058.0 1931.8C1065.8 1929.7 1076.4 1930.5 1083.9 1933.8C1085.3 1934.5 1086.6 1934.8 1086.7 1934.6C1086.9 1934.3 1084.9 1929.6 1077.0 1911.8C1076.5 1910.7 1075.4 1908.3 1074.6 1906.5C1073.8 1904.7 1071.6 1899.7 1069.7 1895.4C1067.9 1891.0 1066.2 1887.5 1066.0 1887.5C1065.8 1887.5 1048.2 1926.4 1043.2 1937.9C1042.8 1938.8 1043.4 1938.6 1045.0 1937.5ZM947.9 1916.0C965.0 1909.5 969.4 1885.0 955.9 1871.4C950.7 1866.2 944.0 1864.0 932.6 1864.0L926.5 1864.0 926.5 1890.8L926.5 1917.6 935.6 1917.4C943.7 1917.2 945.1 1917.0 947.9 1916.0Z"/></symbol></svg>
+
+<div class="demo"><span>Démonstration : rien n’est envoyé.</span><a id="bascule" href="#administration">Voir l’administration</a></div>
+<header><div class="w"><a class="home" href="#accueil" aria-label="Amatera, accueil"><svg viewBox="0 0 946 134"><use href="#wm"/></svg></a>
+<nav aria-label="Navigation"><a href="#soins">Soins</a><a href="#rituels">Rituels</a><a href="#fidelite">Fidélité</a><a href="#parrainage">Parrainage</a><a href="#praticienne">Praticienne</a><a class="btn" href="#rendez-vous">Rendez-vous</a></nav></div></header>
+
+<main>
+<section class="hero" id="accueil"><div class="disc"></div><div class="w"><div>
+<h1><svg viewBox="0 0 946 134" role="img" aria-label="Amatera"><use href="#wm"/></svg></h1>
+<p class="lead">Massages réservés aux femmes, à <span class="nb">La Chaux-de-Fonds</span>.</p>
+<p class="it">Chaque instant pour soi compte.</p>
+<a class="btn" href="#rendez-vous">Prendre rendez-vous</a></div>
+<svg class="fig trace" viewBox="300 880 720 950" aria-hidden="true"><defs>
+<mask id="ma" maskUnits="userSpaceOnUse" x="280" y="860" width="760" height="990"><path class="ta" pathLength="1" d="M659 894A348 358 0 0 0 311 1252A348 358 0 0 0 529 1584"/><path class="ta" pathLength="1" d="M659 894A348 358 0 0 1 1007 1252A348 358 0 0 1 789 1584"/></mask>
+<mask id="mc" maskUnits="userSpaceOnUse" x="280" y="860" width="760" height="990"><path class="tc" pathLength="1" d="M602 1421C596 1414 578 1395 566 1380C555 1364 539 1342 533 1326C527 1311 526 1300 529 1286C532 1273 542 1259 552 1245C562 1230 580 1214 590 1199C601 1184 608 1171 612 1154C616 1137 612 1115 613 1097C615 1079 614 1061 619 1047C624 1032 634 1019 645 1011C655 1003 670 1000 682 1001C695 1002 711 1006 719 1015C728 1024 732 1042 732 1054C732 1066 726 1080 719 1090C713 1100 702 1107 694 1116C686 1124 674 1133 672 1143C671 1153 676 1163 685 1176C694 1189 714 1203 728 1219C742 1234 759 1251 768 1269C777 1287 783 1308 783 1326C782 1345 775 1363 765 1380C756 1396 740 1413 724 1428C707 1444 686 1456 666 1473C647 1489 626 1506 609 1526C592 1545 575 1566 565 1589C554 1612 546 1639 545 1663C544 1688 551 1715 559 1735C567 1756 579 1771 595 1787C610 1803 643 1823 652 1830"/></mask></defs>
+<g mask="url(#ma)"><path class="o" d="M831.2 1565.6C831.5 1565.4 833.2 1564.2 835.0 1563.1C836.8 1562.0 838.5 1560.8 838.9 1560.5C839.2 1560.2 839.6 1560.0 839.7 1560.0C840.0 1560.0 852.2 1551.8 857.9 1547.7C886.7 1527.4 918.1 1495.4 939.3 1464.8C940.6 1462.8 942.4 1460.2 943.2 1459.0C949.4 1450.1 959.4 1432.9 965.3 1420.8C967.4 1416.6 969.3 1412.8 969.5 1412.4C969.9 1411.6 971.4 1408.5 976.5 1396.8C977.1 1395.4 979.3 1389.6 981.1 1384.8C983.3 1379.0 988.4 1363.3 989.6 1359.2C992.1 1349.8 993.6 1344.1 994.0 1342.1C994.3 1340.9 994.7 1339.0 995.0 1337.9C995.3 1336.8 995.8 1334.7 996.0 1333.3C996.3 1331.9 996.7 1329.6 997.0 1328.2C997.3 1326.9 998.0 1323.2 998.5 1320.0C999.4 1314.8 999.9 1311.4 1001.5 1299.2C1002.0 1295.1 1002.7 1286.9 1003.5 1274.1C1005.0 1250.9 1002.1 1212.3 997.0 1188.8C996.7 1187.4 996.3 1185.0 996.0 1183.5C995.8 1182.0 995.5 1180.4 995.3 1180.0C995.1 1179.6 994.7 1177.8 994.3 1176.0C991.9 1165.1 984.9 1141.4 982.3 1135.2C981.9 1134.4 981.5 1133.2 981.3 1132.5C981.1 1131.8 980.5 1130.3 980.0 1129.1C979.4 1128.0 979.0 1126.7 979.0 1126.3C979.0 1125.9 978.8 1125.4 978.6 1125.3C978.3 1125.1 978.0 1124.4 977.8 1123.6C977.6 1122.9 977.0 1121.4 976.5 1120.3C976.0 1119.2 975.0 1116.8 974.3 1115.0C951.0 1060.1 909.0 1006.7 862.0 972.2C860.5 971.1 858.0 969.3 856.5 968.1C842.6 957.8 814.0 941.2 799.0 934.8C797.8 934.3 795.6 933.3 794.2 932.7C786.7 929.3 773.9 924.5 765.2 921.7C762.2 920.7 759.4 919.8 759.0 919.6C757.4 919.0 745.1 915.6 740.2 914.4C732.8 912.6 728.0 911.6 713.5 908.9C707.2 907.8 692.8 906.1 683.5 905.5C645.9 903.0 610.2 906.4 573.2 916.1C571.0 916.6 568.8 917.3 568.2 917.5C567.7 917.7 566.1 918.2 564.8 918.5C563.4 918.8 561.8 919.3 561.2 919.5C560.7 919.7 558.0 920.6 555.2 921.5C552.5 922.4 549.8 923.3 549.2 923.5C548.7 923.8 547.2 924.3 545.8 924.7C541.8 926.1 530.9 930.5 521.5 934.6C514.7 937.6 499.3 945.5 492.8 949.4C491.1 950.3 489.1 951.5 488.2 952.0C483.6 954.7 480.8 956.5 472.5 962.1C461.1 969.8 462.2 969.0 456.0 973.7C431.5 992.3 406.5 1017.4 388.9 1041.0C386.1 1044.7 383.2 1048.5 382.5 1049.5C379.6 1053.3 371.9 1065.1 368.0 1071.8C365.7 1075.6 363.5 1079.3 363.1 1080.0C360.9 1083.5 352.4 1100.0 349.9 1105.8C345.7 1114.9 345.0 1116.5 345.0 1116.8C345.0 1116.9 344.5 1118.2 343.8 1119.6C343.1 1121.1 342.4 1122.9 342.2 1123.6C342.0 1124.4 341.7 1125.1 341.4 1125.3C341.2 1125.4 341.0 1125.9 341.0 1126.3C341.0 1126.7 340.6 1128.0 340.0 1129.1C339.5 1130.3 338.9 1131.8 338.7 1132.5C338.5 1133.2 338.1 1134.4 337.7 1135.2C336.1 1139.1 332.6 1150.1 329.7 1160.5C326.5 1172.1 325.4 1176.8 323.5 1186.1C323.2 1187.4 322.8 1189.6 322.5 1190.9C319.1 1207.0 316.0 1239.4 316.0 1257.6C316.0 1266.1 317.1 1286.7 318.1 1294.8C318.3 1297.2 318.8 1301.0 319.0 1303.2C319.7 1309.9 321.4 1320.9 322.5 1326.1C323.7 1331.7 324.0 1333.5 324.8 1337.0C326.2 1343.4 326.4 1344.1 327.7 1349.1C328.9 1353.9 331.6 1363.2 332.6 1366.5C333.8 1370.3 335.1 1374.3 335.5 1375.2C335.7 1375.8 336.6 1378.3 337.5 1380.8C339.1 1385.3 342.7 1394.9 343.5 1396.8C351.5 1415.1 356.6 1425.3 363.6 1437.8C367.1 1443.9 374.1 1455.1 377.0 1459.2C377.9 1460.6 379.2 1462.5 379.8 1463.5C380.5 1464.5 381.2 1465.5 381.4 1465.8C381.6 1466.0 383.2 1468.3 385.0 1470.8C401.5 1493.8 425.7 1519.1 448.8 1537.6C458.0 1545.0 479.2 1560.0 480.3 1560.0C480.5 1560.0 484.6 1562.7 485.5 1563.3C485.6 1563.4 485.5 1563.6 485.4 1563.8C485.1 1564.0 483.2 1563.2 482.5 1562.5C482.4 1562.4 481.7 1561.9 481.1 1561.6C480.4 1561.2 479.1 1560.5 478.2 1560.0C476.4 1559.0 471.9 1556.1 468.8 1554.0C467.8 1553.3 466.4 1552.4 465.8 1552.0C460.1 1548.4 445.1 1537.2 436.5 1530.1C403.6 1502.7 372.5 1465.3 352.8 1429.3C347.1 1419.0 341.1 1406.9 337.6 1399.0C335.6 1394.5 332.1 1386.2 331.0 1383.2C330.4 1381.6 329.3 1378.7 328.6 1376.8C327.8 1374.8 326.2 1370.2 325.0 1366.5C323.8 1362.8 322.7 1359.3 322.4 1358.8C322.2 1358.2 321.6 1356.4 321.2 1354.8C320.7 1353.1 320.0 1350.3 319.5 1348.5C317.3 1340.6 315.3 1333.1 315.0 1331.2C314.8 1330.2 313.9 1325.8 313.0 1321.5C312.1 1317.2 311.2 1312.4 311.0 1310.8C310.8 1309.1 310.2 1305.6 309.8 1303.0C309.0 1297.7 307.6 1286.6 307.0 1279.5C305.6 1265.3 305.9 1225.8 307.5 1213.2C309.9 1194.5 310.7 1189.0 312.4 1180.0C314.1 1171.3 316.1 1162.3 316.6 1161.4C316.8 1160.9 317.0 1160.1 317.0 1159.4C317.0 1158.8 317.4 1156.8 318.0 1155.0C318.5 1153.2 319.8 1148.9 320.8 1145.5C323.7 1135.6 324.3 1133.6 326.2 1128.0C328.4 1121.7 329.9 1117.8 330.8 1115.8C331.1 1114.9 332.5 1111.4 333.9 1108.0C341.0 1090.3 352.0 1069.2 363.9 1050.5C367.9 1044.3 369.4 1042.1 375.7 1033.3C400.9 997.9 440.3 961.3 477.0 939.1C480.1 937.3 490.6 931.1 494.0 929.3C497.2 927.5 516.3 918.0 516.7 918.0C516.8 918.0 518.8 917.1 521.1 916.1C523.4 915.0 528.3 913.0 532.0 911.5C535.7 910.1 539.2 908.8 539.8 908.5C540.3 908.3 541.5 907.8 542.5 907.5C543.5 907.2 544.7 906.7 545.2 906.5C545.8 906.3 547.1 905.8 548.2 905.5C549.4 905.2 550.7 904.7 551.2 904.5C552.2 904.1 559.3 901.9 566.2 900.0C568.2 899.4 570.4 898.8 571.2 898.5C572.1 898.3 573.8 897.9 575.0 897.6C576.2 897.3 579.0 896.6 581.2 896.1C585.0 895.2 593.1 893.5 598.8 892.5C604.7 891.4 607.3 891.0 618.2 889.5C620.2 889.3 624.9 888.8 628.8 888.5C632.6 888.2 638.3 887.7 641.4 887.5C648.0 886.9 673.4 886.9 679.2 887.5C681.5 887.7 686.7 888.2 691.0 888.5C695.3 888.8 700.1 889.2 701.8 889.5C703.4 889.7 706.7 890.2 709.0 890.5C713.3 891.1 716.6 891.6 721.2 892.5C729.5 894.0 735.2 895.2 738.5 896.0C740.6 896.5 743.4 897.2 744.8 897.5C746.1 897.8 747.9 898.3 748.8 898.5C749.6 898.8 751.8 899.4 753.8 900.0C760.7 901.9 767.8 904.1 768.8 904.5C769.3 904.7 770.6 905.2 771.8 905.5C775.7 906.6 794.0 913.8 799.4 916.3C801.4 917.2 803.2 918.0 803.3 918.0C803.8 918.0 822.9 927.5 827.0 929.8C832.5 932.8 832.8 933.0 843.0 939.1C846.8 941.4 863.0 952.3 866.6 955.1C900.1 980.3 925.5 1006.4 949.3 1040.2C953.8 1046.7 965.0 1064.5 965.0 1065.3C965.0 1065.4 965.5 1066.4 966.2 1067.4C970.6 1074.2 981.4 1096.2 986.1 1108.0C987.5 1111.4 988.9 1114.9 989.2 1115.8C992.5 1123.3 999.0 1143.4 1002.0 1155.5C1002.6 1157.8 1003.4 1160.9 1003.8 1162.2C1004.4 1164.5 1006.2 1172.5 1006.8 1176.0C1009.0 1187.2 1010.5 1197.0 1011.5 1205.2C1011.8 1207.7 1012.2 1211.4 1012.5 1213.5C1014.1 1226.1 1014.4 1265.4 1013.1 1279.2C1012.3 1287.0 1011.0 1298.1 1010.2 1303.0C1009.8 1305.6 1009.2 1309.2 1009.0 1311.0C1008.8 1312.8 1008.4 1314.6 1008.3 1315.0C1008.1 1315.4 1007.7 1317.5 1007.3 1319.8C1006.3 1325.3 1004.6 1333.3 1003.8 1336.2C1003.4 1337.6 1002.6 1340.7 1002.0 1343.0C1000.6 1348.4 999.2 1353.5 998.0 1357.0C997.5 1358.5 996.9 1360.8 996.5 1362.0C996.2 1363.2 995.7 1364.6 995.5 1365.1C995.2 1365.6 995.0 1366.2 995.0 1366.5C995.0 1366.9 991.4 1377.0 988.9 1383.5C987.8 1386.3 984.2 1394.9 982.4 1399.0C980.1 1404.3 973.1 1418.5 970.6 1423.1C969.7 1424.7 968.4 1427.2 967.6 1428.6C948.2 1464.6 916.8 1502.4 883.1 1530.4C870.6 1540.7 851.0 1554.8 841.9 1559.9C838.3 1561.9 837.8 1562.3 837.1 1562.9C836.7 1563.2 835.9 1563.6 835.2 1563.8C834.5 1564.0 834.0 1564.3 834.0 1564.5C834.0 1564.7 833.6 1565.0 833.1 1565.2C832.6 1565.4 831.9 1565.6 831.5 1565.8C831.0 1566.0 830.9 1566.0 831.2 1565.6Z"/></g><g mask="url(#mc)"><path class="r" d="M642.5 1823.2C639.8 1821.6 634.3 1817.7 623.6 1809.9C598.0 1791.0 574.7 1766.4 561.0 1744.0C557.5 1738.2 551.9 1727.6 550.4 1723.8C549.9 1722.4 549.1 1720.6 548.8 1719.8C547.9 1717.9 545.6 1711.3 545.0 1709.2C544.7 1708.4 544.1 1706.1 543.5 1704.0C542.1 1699.2 541.4 1695.7 540.0 1687.7C538.6 1680.1 538.3 1655.7 539.4 1649.4C539.7 1647.5 540.2 1644.5 540.5 1642.6C541.3 1637.8 542.4 1632.7 543.2 1629.4C543.7 1627.8 544.3 1625.2 544.8 1623.6C545.9 1619.4 550.0 1607.3 550.5 1606.8C550.8 1606.5 551.0 1606.0 551.0 1605.7C551.0 1605.3 551.7 1603.6 552.5 1601.7C553.3 1599.9 554.0 1598.3 554.0 1598.2C554.0 1597.5 562.1 1581.4 564.5 1577.2C565.9 1574.8 567.6 1572.0 568.1 1571.0C579.5 1551.0 602.3 1522.8 624.9 1500.6C641.4 1484.4 653.7 1473.8 680.8 1452.5C716.6 1424.4 744.2 1396.0 757.6 1373.4C760.5 1368.4 761.2 1367.2 763.3 1362.9C773.2 1343.0 775.8 1322.7 770.9 1302.8C770.4 1300.5 769.8 1298.3 769.5 1297.8C769.3 1297.2 768.8 1295.8 768.5 1294.8C768.2 1293.7 767.5 1291.8 767.0 1290.6C766.4 1289.5 766.0 1288.4 766.0 1288.3C766.0 1287.7 761.6 1279.0 759.5 1275.2C751.9 1262.1 738.6 1244.5 725.5 1230.2C724.0 1228.6 721.7 1226.1 720.5 1224.7C716.1 1219.9 709.9 1213.4 684.2 1186.5C668.6 1170.2 661.9 1159.1 661.1 1148.0C660.2 1134.7 667.4 1124.7 693.2 1103.2C700.7 1097.0 711.0 1086.9 714.4 1082.2C733.6 1056.3 722.7 1020.2 692.8 1010.7C670.6 1003.7 647.3 1013.4 631.1 1036.4C627.7 1041.2 622.6 1052.3 620.3 1060.0C615.7 1074.9 613.2 1096.9 614.4 1111.1C615.4 1121.8 615.0 1134.5 613.5 1142.2C613.3 1143.6 612.8 1146.3 612.5 1148.2C608.9 1169.3 598.7 1189.7 577.3 1218.7C574.0 1223.1 570.4 1228.0 569.3 1229.6C568.2 1231.1 565.7 1234.6 563.8 1237.3C551.5 1254.6 545.3 1267.4 541.9 1282.7C540.6 1288.5 540.2 1308.2 541.3 1312.5C541.7 1313.7 542.2 1316.1 542.5 1317.8C543.5 1323.2 547.6 1335.8 550.1 1341.5C551.9 1345.5 558.5 1358.7 559.8 1361.0C560.5 1362.2 561.5 1363.9 562.0 1364.8C568.6 1376.4 582.2 1395.6 594.7 1410.9C597.4 1414.3 599.5 1417.2 599.3 1417.3C599.0 1417.7 572.9 1391.8 566.5 1384.6C542.9 1358.4 527.7 1336.1 521.5 1318.5C521.2 1317.5 520.7 1316.3 520.5 1315.8C520.2 1315.2 519.7 1313.4 519.2 1311.8C516.1 1300.3 515.5 1293.1 516.7 1285.0C519.0 1269.8 526.4 1255.2 539.0 1241.3C545.1 1234.4 547.6 1231.8 556.0 1223.0C577.4 1200.6 583.3 1193.6 591.7 1180.5C599.7 1168.1 606.5 1150.7 608.4 1138.0C610.1 1127.0 610.2 1125.8 609.9 1109.4C609.7 1100.2 609.8 1089.2 610.0 1084.8C610.4 1077.4 612.4 1063.5 613.4 1060.5C613.7 1059.8 614.2 1058.0 614.5 1056.5C618.8 1037.1 632.9 1016.0 648.2 1005.8C652.7 1002.8 660.6 998.9 663.3 998.2C664.1 998.0 665.0 997.7 665.2 997.5C665.5 997.3 667.1 996.8 668.8 996.5C670.4 996.2 672.8 995.7 674.0 995.3C677.0 994.6 690.6 994.6 693.5 995.3C694.7 995.7 697.2 996.2 698.9 996.5C700.6 996.9 702.1 997.3 702.3 997.6C702.4 997.8 702.9 998.0 703.4 998.0C703.9 998.0 706.5 999.1 709.1 1000.5C729.0 1010.5 740.0 1029.4 740.0 1053.6C740.0 1061.5 738.6 1070.1 736.5 1074.8C730.0 1089.4 725.6 1095.1 705.9 1114.1C687.2 1132.1 683.0 1138.5 683.0 1148.9C683.0 1159.4 687.4 1166.7 704.4 1184.1C745.9 1226.8 766.2 1253.4 778.2 1281.0C779.0 1282.8 780.0 1285.2 780.5 1286.2C782.3 1290.2 787.2 1305.9 788.0 1310.3C788.3 1311.6 788.8 1314.7 789.3 1317.0C790.5 1323.1 790.5 1347.4 789.4 1353.5C788.2 1359.5 787.1 1364.6 786.7 1365.5C786.5 1365.9 786.1 1367.5 785.7 1369.0C785.3 1370.5 784.8 1372.2 784.6 1372.8C784.3 1373.3 783.4 1375.8 782.5 1378.2C780.8 1383.1 775.5 1394.2 773.0 1398.2C772.2 1399.6 771.3 1401.1 771.1 1401.5C770.6 1402.8 764.0 1412.5 760.8 1416.8C746.0 1436.6 726.3 1455.5 696.7 1478.2C691.4 1482.3 670.3 1499.1 670.0 1499.5C669.9 1499.6 665.4 1503.4 660.1 1507.9C631.0 1532.6 608.5 1555.4 591.3 1577.8C589.2 1580.5 587.2 1583.1 586.8 1583.5C584.0 1587.1 574.8 1601.2 570.9 1608.0C569.0 1611.2 563.1 1623.2 562.0 1626.0C553.5 1647.4 551.0 1659.4 551.0 1678.5C551.0 1694.4 552.6 1704.0 557.7 1719.1C561.8 1731.2 570.5 1747.6 578.7 1758.8C590.5 1774.8 601.2 1786.5 618.8 1802.5C622.4 1805.9 632.9 1814.6 639.4 1819.7C646.0 1825.0 646.4 1825.4 642.5 1823.2Z"/></g></svg></div></section>
+
+<section id="soins"><div class="w"><div class="rule"><h2>Carte des soins</h2></div><div class="two">
+<div><h3>Massage relaxant ou décontractant</h3><p>Gestes doux et enveloppants ou travail plus profond sur les tensions. La pression et les zones sont adaptées à vos envies.</p>
+<ul class="pr"><li><a href="#rendez-vous" data-soin="zone"><span>Zone ciblée</span><span>30 min</span><b>50 CHF</b></a></li><li><a href="#rendez-vous" data-soin="corps"><span>Corps entier</span><span>60 min</span><b>90 CHF</b></a></li><li><a href="#rendez-vous" data-soin="corps90"><span>Corps entier approfondi</span><span>90 min</span><b>130 CHF</b></a></li></ul></div>
+<div><h3>Massage crânien</h3><ul class="pr c"><li><a href="#rendez-vous" data-soin="cranien30"><span>30 min</span><b>50 CHF</b></a></li><li><a href="#rendez-vous" data-soin="cranien45"><span>45 min</span><b>70 CHF</b></a></li><li><a href="#rendez-vous" data-soin="cranien60"><span>60 min</span><b>90 CHF</b></a></li></ul></div>
+</div></div></section>
+
+<section class="rit" id="rituels"><div class="w"><h2>Les rituels signature</h2><p>Pour chaque rituel, choisissez un massage relaxant ou décontractant.</p>
+<article><div><h3>Évasion</h3><p class="t">60 min</p></div><div class="bar"><span style="width:50%"><b>30 min</b>Massage du dos</span><span style="width:50%"><b>30 min</b>Massage crânien</span></div><p class="p">90 CHF<a href="#rendez-vous" data-soin="evasion" aria-label="Réserver le rituel Évasion">Réserver</a></p></article>
+<article><div><h3>Harmonie</h3><p class="t">90 min</p></div><div class="bar"><span style="width:66.6%"><b>60 min</b>Massage du corps</span><span style="width:33.4%"><b>30 min</b>Massage crânien</span></div><p class="p">130 CHF<a href="#rendez-vous" data-soin="harmonie" aria-label="Réserver le rituel Harmonie">Réserver</a></p></article>
+<article><div><h3>AMATERA</h3><p class="t">120 min</p></div><div class="bar"><span style="width:75%"><b>90 min</b>Massage du corps</span><span style="width:25%"><b>30 min</b>Massage crânien</span></div><p class="p">160 CHF<a href="#rendez-vous" data-soin="amatera" aria-label="Réserver le rituel AMATERA">Réserver</a></p></article>
+</div></section>
+
+<section class="fid" id="fidelite"><div class="w"><div><h2>Carte de fidélité</h2>
+<dl><div><dt>Soin de 30 à 45 min</dt><dd>1 tampon</dd></div><div><dt>Soin de 60 min et plus</dt><dd>2 tampons</dd></div></dl>
+<p class="fine">Carte nominative valable 12 mois. Hors promotions et cures. Avantage non cumulable avec d’autres offres.</p></div>
+<div class="card"><div><div class="st" aria-hidden="true"><span><svg viewBox="0 0 310 850"><use href="#fi"/></svg></span><span><svg viewBox="0 0 310 850"><use href="#fi"/></svg></span><span><svg viewBox="0 0 310 850"><use href="#fi"/></svg></span><span><svg viewBox="0 0 310 850"><use href="#fi"/></svg></span><span><svg viewBox="0 0 310 850"><use href="#fi"/></svg></span><span><svg viewBox="0 0 310 850"><use href="#fi"/></svg></span><span><svg viewBox="0 0 310 850"><use href="#fi"/></svg></span><span><svg viewBox="0 0 310 850"><use href="#fi"/></svg></span><span><svg viewBox="0 0 310 850"><use href="#fi"/></svg></span><span><svg viewBox="0 0 310 850"><use href="#fi"/></svg></span></div><h3>10 tampons, un cadeau au choix</h3><p class="gift"><b>30 min de massage crânien en plus ou 30 CHF de réduction</b> à votre prochain rendez-vous.</p></div></div></div></section>
+
+<section class="par" id="parrainage"><div class="arc a1"></div><div class="arc a2"></div><div class="w"><h3>Parrainage</h3><h2>15 CHF pour chacune</h2><p class="it">Les belles découvertes se partagent.</p>
+<div class="steps"><p><b>Pour vous</b>15 CHF de réduction sur votre premier soin.</p><p><b>Pour votre marraine</b>Une fois ce soin effectué et réglé, 15 CHF de réduction sur son prochain soin.</p></div>
+<p class="fine"><b>Soins de 60 min minimum, hors cures.</b> Une réduction par séance, non cumulable avec une autre remise. Les deux soins donnent droit aux tampons de fidélité.</p></div></section>
+
+<section class="prat" id="praticienne"><div class="w"><svg class="fig" viewBox="0 0 720 950" aria-hidden="true"><use href="#em"/></svg><div><h2>Kernamie Auger</h2><p>Praticienne diplômée, elle exerce depuis 4 ans. Elle a effectué des stages dans différents pays afin de perfectionner ses techniques et son savoir-faire.</p></div></div></section>
+
+<section class="soon"><p>Prochainement</p><ul><li>Drainage lymphatique manuel</li><li>Réflexologie plantaire</li></ul></section>
+
+<section class="resa" id="rendez-vous"><div class="w"><h2>Prendre rendez-vous</h2><p class="intro">Kernamie Auger vous reçoit à <span class="nb">La Chaux-de-Fonds</span>. Les soins sont réservés aux femmes.<br><b id="ouverture"></b></p>
+<p id="ferme" hidden>La réservation en ligne n’est pas encore ouverte.</p>
+<form class="panneau" id="resa" hidden novalidate>
+<label for="soin">Votre soin</label><select id="soin" name="soin"></select>
+<fieldset id="styles" hidden><legend>Votre massage</legend><div class="opt"><label><input type="radio" name="style_soin" value="relaxant" checked>Relaxant</label><label><input type="radio" name="style_soin" value="decontractant">Décontractant</label></div></fieldset>
+<fieldset id="quand" hidden><legend>Le jour et l’heure</legend><div id="jours"></div><div id="heures"></div></fieldset>
+<fieldset id="qui" hidden><legend>Vos coordonnées</legend><p id="resume"></p><div class="duo2"><label>Prénom<input id="prenom" name="prenom" autocomplete="given-name" maxlength="40"></label><label>Téléphone<input id="telephone" name="telephone" type="tel" autocomplete="tel" maxlength="25"></label></div>
+<label class="miel" aria-hidden="true">Ne pas remplir<input name="site" tabindex="-1" autocomplete="off"></label>
+<label class="ck"><input type="checkbox" id="femme" name="femme">Ce rendez-vous est pour une femme.</label>
+<button class="btn" id="envoyer">Envoyer ma demande</button><p class="fine">Votre prénom et votre numéro servent uniquement à votre rendez-vous. Ils sont effacés 30 jours après.</p></fieldset>
+<p id="err" role="alert"></p></form>
+<div class="panneau" id="fiche" tabindex="-1" hidden></div></div></section>
+</main>
+
+<main id="adm" hidden></main>
+<footer class="pied"><div class="w"><div class="top"><div><h2>Amatera</h2><p>Massages réservés aux femmes, à <span class="nb">La Chaux-de-Fonds</span>.</p><div id="coord"></div></div>
+<svg class="fig" viewBox="0 0 720 950" aria-hidden="true"><use href="#em"/></svg></div>
+<div class="end"><span>Prix en francs suisses (CHF)</span></div></div></footer>
+<script>{
+const $ = s => document.querySelector(s), form = $('#resa'), panneau = $('#fiche');
+const h = t => String(t).replace(/[&<>"']/g, c => '&#' + c.charCodeAt() + ';');
+const jourDe = s => new Date(s.slice(0, 10) + 'T12:00');
+const dit = (s, o) => jourDe(s).toLocaleDateString('fr-CH', o);
+let soins = [], jours = {}, choix = {}, tour = 0;
+
+const J = ['', 'lundi', 'mardi', 'mercredi', 'jeudi', 'vendredi', 'samedi', 'dimanche'];
+const court = x => x.replace(/^0/, '').replace(':', 'h').replace(/h00$/, 'h');
+// « Mercredi et samedi, de 9h à 20h » : les jours aux mêmes heures sont réunis.
+function ouverture(hor) {
+  const g = {};
+  Object.entries(hor).forEach(([j, p]) => { if (p.length) (g[p.map(([a, b]) => `de ${court(a)} à ${court(b)}`).join(' et ')] ||= []).push(J[j]); });
+  return Object.entries(g).map(([t, l]) => { const s = l.length > 1 ? l.slice(0, -1).join(', ') + ' et ' + l.at(-1) : l[0]; return s[0].toUpperCase() + s.slice(1) + ', ' + t; }).join(' ; ');
+}
+
+const erreur = t => { $('#err').textContent = t || ''; };
+const soin = () => soins.find(s => s.id === form.soin.value);
+
+function dessinerSoins() {
+  const g = {};
+  soins.forEach(s => (g[s.groupe] ||= []).push(s));
+  form.soin.innerHTML = '<option value="">Choisissez un soin</option>' + Object.entries(g).map(([n, l]) =>
+    `<optgroup label="${h(n)}">${l.map(s => `<option value="${h(s.id)}">${h(s.nom)}, ${s.duree} min, ${s.prix} CHF</option>`).join('')}</optgroup>`).join('');
+}
+async function chargerJours() {
+  const s = soin(), n = ++tour;
+  choix = {}; jours = {}; erreur();
+  $('#styles').hidden = !s?.style;
+  $('#quand').hidden = !s; $('#qui').hidden = true; $('#heures').replaceChildren();
+  if (!s) return;
+  $('#jours').innerHTML = '<p>Recherche des disponibilités…</p>';
+  try {
+    const r = await api('libres?soin=' + s.id);
+    if (n !== tour) return;              // un autre soin a été choisi entre-temps
+    jours = r.jours;
+  } catch (e) { if (n === tour) { $('#jours').replaceChildren(); erreur(e.message); } return; }
+  const l = Object.keys(jours);
+  $('#jours').innerHTML = l.length ? l.map(d => `<button type="button" aria-pressed="false" data-d="${h(d)}"><span>${dit(d, {weekday: 'short'})}</span><b>${dit(d, {day: 'numeric'})}</b><span>${dit(d, {month: 'short'})}</span></button>`).join('')
+    : '<p>Aucune disponibilité pour ce soin pour le moment.</p>';
+  if (l.length) choisirJour(l[0]);
+}
+const presser = (zone, k, v) => zone.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b.dataset[k] === v));
+function choisirJour(d) {
+  choix = {date: d}; $('#qui').hidden = true; erreur();
+  presser($('#jours'), 'd', d);
+  $('#heures').innerHTML = `<p>${dit(d, {weekday: 'long', day: 'numeric', month: 'long'})}</p>` + jours[d].map((x, i) => `<button type="button" style="--i:${i}" aria-pressed="false" data-h="${h(x)}">${h(x)}</button>`).join('');
+}
+$('#jours').onclick = e => { const b = e.target.closest('button'); if (b) choisirJour(b.dataset.d); };
+$('#heures').onclick = e => {
+  const b = e.target.closest('button'); if (!b) return;
+  choix.heure = b.dataset.h; presser($('#heures'), 'h', choix.heure);
+  $('#qui').hidden = false; erreur();
+  $('#resume').textContent = `${soin().nom}, ${dit(choix.date, {weekday: 'long', day: 'numeric', month: 'long'})} à ${choix.heure}, ${soin().prix} CHF`;
+};
+form.soin.onchange = chargerJours;
+form.onsubmit = async e => {
+  e.preventDefault();
+  if (!choix.heure) return erreur('Choisissez une heure.');
+  const b = $('#envoyer'); b.disabled = true; erreur();
+  try {
+    const r = await api('reserver', {soin: form.soin.value, style: form.style_soin.value, ...choix, prenom: form.prenom.value, telephone: form.telephone.value, femme: form.femme.checked, site: form.site.value});
+    montrer(r.rdv, true);
+  } catch (x) {
+    const m = x.message;
+    if (/plus libre/.test(m)) await chargerJours();
+    erreur(m);
+  }
+  b.disabled = false;
+};
+
+const utc = s => new Date(s.replace(' ', 'T')).toISOString().replace(/[-:]|\.\d+/g, '');
+function montrer(r, nouveau) {
+  form.hidden = true; panneau.hidden = false;
+  const lien = location.origin + location.pathname + `?id=${r.id}&cle=${r.cle}#rendez-vous`;
+  const annule = r.etat === 'annule', passe = new Date(r.debut.replace(' ', 'T')) < new Date();
+  const google = 'https://calendar.google.com/calendar/render?' + new URLSearchParams({action: 'TEMPLATE', text: 'Amatera : ' + r.soin, dates: utc(r.debut) + '/' + utc(r.fin), details: `${r.duree} min, ${r.prix} CHF\nVoir ou annuler : ${lien}`, location: r.adresse || ''});
+  panneau.innerHTML = `<h3>${annule ? 'Rendez-vous annulé' : r.etat === 'confirme' ? 'Rendez-vous confirmé' : nouveau ? 'Merci ' + h(r.prenom) + ', votre demande est envoyée' : 'Demande en attente de confirmation'}</h3>
+    <p class="grand">${dit(r.debut, {weekday: 'long', day: 'numeric', month: 'long'})} à ${h(r.debut.slice(11))}</p>
+    <p>${h(r.soin)}, ${r.duree} min, ${r.prix} CHF</p>
+    ${annule || passe ? '' : `${r.etat === 'attente' ? '<p>Amatera vous contacte par téléphone pour confirmer.</p>' : ''}
+    <div class="acts"><a class="btn" id="ics" href="${h((window.API_URL || '') + `?a=ics&id=${r.id}&cle=${r.cle}`)}">Ajouter à mon agenda</a><a class="btn clair" target="_blank" rel="noopener" href="${h(google)}">Google Agenda</a></div>
+    <p class="fine">L’agenda garde aussi le lien pour voir ou annuler votre rendez-vous.</p>
+    <div class="acts"><button type="button" class="lien" id="copier">Copier ce lien</button><button type="button" class="lien" id="annuler">Annuler le rendez-vous</button></div>`}
+    <p id="note" role="status"></p>${annule || passe ? '<button type="button" class="btn" id="autre">Prendre un autre rendez-vous</button>' : ''}`;
+  const note = t => { $('#note').textContent = t; };
+  if ($('#autre')) $('#autre').onclick = () => { history.replaceState(null, '', location.pathname + '#rendez-vous'); panneau.hidden = true; form.hidden = false; form.reset(); chargerJours(); };
+  if (!$('#annuler')) return;
+  $('#copier').onclick = () => navigator.clipboard.writeText(lien).then(() => note('Lien copié.'), () => note(lien));
+  $('#annuler').onclick = async e => {
+    const b = e.currentTarget;
+    if (!b.dataset.sur) { b.dataset.sur = 1; b.textContent = 'Oui, annuler définitivement'; return; }
+    try { montrer((await api('annuler', {id: r.id, cle: r.cle})).rdv); } catch (x) { note(x.message); }
+  };
+  if (nouveau) panneau.focus();
+  document.dispatchEvent(new CustomEvent('fiche', {detail: r}));
+}
+
+window.demarrer = async () => {
+  try {
+    const i = await api('infos'); soins = i.soins;
+    $('#ouverture').textContent = ouverture(i.horaires);
+    const c = [];
+    if (i.telephone) c.push(`<a href="tel:${h(i.telephone.replace(/[^\d+]/g, ''))}">${h(i.telephone)}</a>`);
+    if (i.email) c.push(`<a href="mailto:${h(i.email)}">${h(i.email)}</a>`);
+    if (i.adresse) c.push(`<span>${h(i.adresse)}</span>`);
+    $('#coord').innerHTML = c.join('');
+    dessinerSoins();
+    form.hidden = !i.ouvert; $('#ferme').hidden = i.ouvert;
+    const q = new URLSearchParams(location.search);
+    if (q.get('id')) try { montrer((await api(`rdv?id=${encodeURIComponent(q.get('id'))}&cle=${encodeURIComponent(q.get('cle') || '')}`)).rdv); } catch (e) { erreur(e.message); }
+  } catch (e) { $('#ferme').hidden = false; $('#ferme').textContent = e.message; form.hidden = true; }
+};
+document.addEventListener('click', e => {
+  const l = e.target.closest('[data-soin]'); if (!l || form.hidden) return;
+  form.soin.value = l.dataset.soin; chargerJours();
+});
+}
+</script><script>// Lance l'animation d'un bloc quand il arrive à l'écran, une seule fois. Sans ce script, tout reste visible.
+if (matchMedia('(prefers-reduced-motion: no-preference)').matches && 'IntersectionObserver' in window) {
+  document.querySelectorAll('.st span').forEach((s, i) => s.style.setProperty('--i', i));
+  document.querySelectorAll('main h2, main h3, .prat .w, .panneau, .card, .steps, .soon ul').forEach(e => { if (!e.closest('#fiche, #adm, .rule, .card .card, .prat .w *, .rit article')) e.classList.add('monte'); });
+  const blocs = document.querySelectorAll('.rule, .two > div, .rit article, .fid .w > div, .card, .par, .prat, .soon, .resa');
+  const io = new IntersectionObserver(l => l.forEach(x => {
+    if (!x.isIntersecting) return;
+    io.unobserve(x.target); x.target.classList.replace('attend', 'vu');
+  }), {rootMargin: '0px 0px -12% 0px'});
+  blocs.forEach(b => { if (b.getBoundingClientRect().top > innerHeight * .88) { b.classList.add('attend'); io.observe(b); } });
+}
+</script><script>{
+const R = document.getElementById('adm'), $ = s => R.querySelector(s);
+const h = t => String(t ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt() + ';');
+const J = ['', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi', 'Dimanche'];
+const long = d => new Date(d.slice(0, 10) + 'T12:00').toLocaleDateString('fr-CH', {weekday: 'long', day: 'numeric', month: 'long'});
+const local = () => { const d = new Date(), z = n => String(n).padStart(2, '0'); return `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())} ${z(d.getHours())}:${z(d.getMinutes())}`; };
+let E, onglet = 'rdv';
+const champ = (n, t, v = '', a = '') => `<label>${t}<input name="${n}" id="adm-${n}" value="${h(v)}" ${a}></label>`;
+const note = (t, mal) => { const n = $('#avis'); if (n) { n.textContent = t; n.className = mal ? 'mal' : 'bien'; } };
+
+async function agir(a, d, ok) {
+  try { E = await api(a, d); dessiner(); if (ok) note(ok); return true; }
+  catch (e) { if (e.connexion) entree(e.installation, a === 'admin' ? '' : e.message); else note(e.message, true); }
+}
+function entree(installation, message = '') {
+  R.innerHTML = `<form class="boite entree" id="f"><h2>${installation ? 'Première connexion' : 'Administration'}</h2>
+    ${installation ? '<p>Choisissez vos identifiants. Le code d’installation vous a été remis avec le site.</p>' + champ('code', 'Code d’installation', '', 'required autocomplete="off"') : ''}
+    ${champ('utilisateur', 'Nom d’utilisateur', '', 'required autocomplete="username" autocapitalize="none"')}
+    ${champ('motdepasse', 'Mot de passe', '', `required type="password" ${installation ? 'minlength="10" autocomplete="new-password"' : 'autocomplete="current-password"'}`)}
+    <button class="btn">${installation ? 'Créer mon accès' : 'Se connecter'}</button><p id="avis" role="status"></p></form>`;
+  if (message) note(message, true);
+  $('#f').onsubmit = e => { e.preventDefault(); agir(installation ? 'installer' : 'connexion', Object.fromEntries(new FormData(e.target))); };
+}
+
+const carte = r => `<li class="rdv ${h(r.etat)}"><div class="hh"><b>${h(r.debut.slice(11))}</b><span>${h(r.fin.slice(11))}</span></div>
+  <div><b>${h(r.prenom)}</b> ${r.etat === 'attente' ? '<em>à confirmer</em>' : r.etat === 'annule' ? `<em>annulé${r.par_cliente ? ' par la cliente' : ''}</em>` : ''}
+  <p>${h(r.soin)}, ${r.duree} min, ${r.prix} CHF</p>${r.telephone ? `<a href="tel:${h(r.telephone.replace(/[^\d+]/g, ''))}">${h(r.telephone)}</a>` : ''}
+  <div class="acts">${r.etat !== 'confirme' ? `<button data-e="confirme" data-id="${h(r.id)}">${r.etat === 'annule' ? 'Rétablir' : 'Confirmer'}</button>` : ''}${r.etat !== 'annule' ? `<button class="clair" data-e="annule" data-id="${h(r.id)}">Annuler</button>` : `<button class="clair" data-e="efface" data-id="${h(r.id)}">Effacer</button>`}</div></div></li>`;
+function parJour(l) {
+  const g = {}; l.forEach(r => (g[r.debut.slice(0, 10)] ||= []).push(r));
+  return Object.entries(g).map(([d, x]) => `<h3>${long(d)}</h3><ul>${x.map(carte).join('')}</ul>`).join('');
+}
+const vues = {
+  rdv() {
+    const n = local(), futurs = E.rdv.filter(r => r.fin >= n), att = futurs.filter(r => r.etat === 'attente');
+    return `<section class="boite"><h2>${att.length ? att.length + (att.length > 1 ? ' demandes à confirmer' : ' demande à confirmer') : 'Aucune demande en attente'}</h2>${parJour(att)}</section>
+    <section class="boite"><h2>Rendez-vous à venir</h2>${parJour(futurs.filter(r => r.etat === 'confirme')) || '<p>Rien de prévu pour l’instant.</p>'}</section>
+    <form class="boite" id="ajout"><h2>Ajouter un rendez-vous</h2><p>Pour une cliente qui appelle. Il est confirmé tout de suite.</p>
+      <label>Soin<select name="soin" id="adm-soin">${E.soins.map(s => `<option value="${h(s.id)}">${h(s.nom)}, ${s.duree} min, ${s.prix} CHF</option>`).join('')}</select></label>
+      <label>Type de massage<select name="style" id="adm-style"><option value="relaxant">Relaxant</option><option value="decontractant">Décontractant</option></select></label>
+      <div class="duo">${champ('date', 'Date', '', `type="date" required min="${n.slice(0, 10)}"`)}${champ('heure', 'Heure', '', 'type="time" required')}</div>
+      <div class="duo">${champ('prenom', 'Prénom', '', 'required maxlength="40"')}${champ('telephone', 'Téléphone', '', 'type="tel" maxlength="25"')}</div><button class="btn">Ajouter</button></form>
+    <details class="boite"><summary>Passés et annulés</summary>${parJour(E.rdv.filter(r => r.fin < n || r.etat === 'annule').reverse()) || '<p>Rien ici.</p>'}<p>Tout est effacé automatiquement après 30 jours.</p></details>`;
+  },
+  horaires() {
+    const g = E.reglages, sel = (n, t, l) => `<label>${t}<select name="${n}" id="adm-${n}">${l.map(([v, x]) => `<option value="${v}" ${+g[n] === v ? 'selected' : ''}>${x}</option>`).join('')}</select></label>`;
+    return `<form class="boite" id="hor"><h2>Horaires de réservation</h2><p>Un jour sans heures est fermé. La deuxième plage sert après une pause de midi.</p>
+      ${J.slice(1).map((j, i) => { const p = g.horaires[i + 1] || []; return `<fieldset><legend>${j}</legend>${[0, 1].map(k => `<span><input type="time" aria-label="${j}, plage ${k + 1}, début" id="h${i + 1}${k}a" value="${h(p[k]?.[0])}"> à <input type="time" aria-label="${j}, plage ${k + 1}, fin" id="h${i + 1}${k}b" value="${h(p[k]?.[1])}"></span>`).join('')}</fieldset>`; }).join('')}
+      <div class="duo">${sel('pause', 'Pause entre deux soins', [0, 10, 15, 20, 30, 45, 60].map(x => [x, x + ' min']))}${sel('pas', 'Un départ possible toutes les', [15, 30, 60].map(x => [x, x + ' min']))}</div>
+      <div class="duo">${sel('delai', 'Réserver au plus tard', [[2, '2 h avant'], [12, '12 h avant'], [24, '24 h avant'], [48, '48 h avant']])}${sel('jours', 'Réserver jusqu’à', [[14, '2 semaines'], [30, '30 jours'], [60, '60 jours'], [90, '90 jours']])}</div>
+      <button class="btn">Enregistrer les horaires</button></form>
+    <form class="boite" id="fer"><h2>Jours de fermeture</h2><p>Vacances, formation, jour férié. Les rendez-vous déjà pris ne sont pas annulés.</p>${champ('fdate', 'Date', '', 'type="date" required')}<button class="btn">Fermer ce jour</button>
+      <ul>${E.fermetures.map(d => `<li class="lig"><span>${long(d)}</span><button type="button" class="clair" data-ouvrir="${h(d)}">Rouvrir</button></li>`).join('')}</ul></form>`;
+  },
+  reglages() {
+    const g = E.reglages;
+    return `<section class="boite"><h2>Mon agenda</h2><p>Abonnez votre téléphone une seule fois : les rendez-vous y apparaissent ensuite tout seuls. La mise à jour peut prendre jusqu’à une heure ou plus, selon le téléphone.</p>
+      <a class="btn" id="abo" href="${h(E.flux.replace(/^https?:/, 'webcal:'))}">Ajouter à l’agenda de ce téléphone</a>
+      <label>Adresse, pour Google Agenda<input id="adm-flux" readonly value="${h(E.flux)}"></label><p>Gardez cette adresse pour vous : elle donne accès à tous les rendez-vous.</p><button type="button" class="clair" id="cle">Renouveler l’adresse</button></section>
+    <form class="boite" id="coo"><h2>Coordonnées</h2><p>Affichées sur le site. Un champ vide n’apparaît pas.</p>${champ('telephone', 'Téléphone', g.telephone, 'type="tel"')}${champ('email', 'E-mail', g.email, 'type="email"')}${champ('adresse', 'Adresse', g.adresse)}
+      ${champ('alerte', 'Me prévenir des demandes à cette adresse e-mail (non affichée)', g.alerte, 'type="email"')}<button class="btn">Enregistrer</button></form>
+    <form class="boite" id="mdp"><h2>Mot de passe</h2>${champ('ancien', 'Mot de passe actuel', '', 'type="password" required autocomplete="current-password"')}${champ('nouveau', 'Nouveau mot de passe', '', 'type="password" required minlength="10" autocomplete="new-password"')}<button class="btn">Changer</button></form>
+    <button type="button" class="clair" id="sortie">Se déconnecter</button>`;
+  }
+};
+function dessiner() {
+  R.innerHTML = `<nav class="ong">${[['rdv', 'Rendez-vous'], ['horaires', 'Horaires'], ['reglages', 'Réglages']].map(([k, t]) => `<button data-o="${k}" aria-pressed="${k === onglet}">${t}</button>`).join('')}</nav><p id="avis" role="status"></p>${Object.values(E.reglages.horaires).some(x => x.length) || onglet === 'horaires' ? '' : '<p class="mal">La réservation en ligne est fermée : renseignez vos horaires pour l’ouvrir.</p>'}${vues[onglet]()}`;
+  const lier = (s, f) => { const x = $(s); if (x) x.onsubmit = e => { e.preventDefault(); f(Object.fromEntries(new FormData(x))); }; };
+  lier('#ajout', d => agir('ajouter', d, 'Rendez-vous ajouté.'));
+  lier('#coo', d => agir('coordonnees', d, 'Coordonnées enregistrées.'));
+  lier('#mdp', d => agir('motdepasse', d, 'Mot de passe changé.'));
+  lier('#fer', d => agir('fermeture', {date: d.fdate, fermer: true}, 'Jour fermé.'));
+  lier('#hor', d => {
+    d.horaires = {};
+    for (let j = 1; j <= 7; j++) d.horaires[j] = [0, 1].map(k => [$(`#h${j}${k}a`).value, $(`#h${j}${k}b`).value]).filter(p => p[0] || p[1]);
+    agir('horaires', d, 'Horaires enregistrés.');
+  });
+  if ($('#cle')) $('#cle').onclick = e => {
+    const b = e.currentTarget;
+    if (!b.dataset.sur) { b.dataset.sur = 1; b.textContent = 'Confirmer : il faudra se réabonner'; return; }
+    agir('cle', {}, 'Nouvelle adresse créée.');
+  };
+  if ($('#sortie')) $('#sortie').onclick = async () => { try { await api('deconnexion', {}); entree(false); } catch (e) { note(e.message, true); } };
+  document.dispatchEvent(new Event('admin'));
+}
+R.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.o) { onglet = b.dataset.o; dessiner(); }
+  if (b.dataset.ouvrir) agir('fermeture', {date: b.dataset.ouvrir, fermer: false}, 'Jour rouvert.');
+  if (b.dataset.e) {
+    if (b.dataset.e !== 'confirme' && !b.dataset.sur) { b.dataset.sur = 1; b.textContent = b.dataset.e === 'annule' ? 'Oui, annuler' : 'Oui, effacer'; return; }
+    agir('etat', {id: b.dataset.id, etat: b.dataset.e}, {confirme: 'Rendez-vous confirmé.', annule: 'Rendez-vous annulé. Pensez à prévenir la cliente.', efface: 'Rendez-vous effacé.'}[b.dataset.e]);
+  }
+});
+window.ouvrirAdmin = () => agir('admin', {});
+}
+</script><script>// Démonstration : remplace le serveur, tout reste dans la mémoire de cette page.
+{
+const SOINS = [
+{"id":"zone","groupe":"Massage relaxant ou décontractant","nom":"Zone ciblée","duree":30,"prix":50,"style":true},
+{"id":"corps","groupe":"Massage relaxant ou décontractant","nom":"Corps entier","duree":60,"prix":90,"style":true},
+{"id":"corps90","groupe":"Massage relaxant ou décontractant","nom":"Corps entier approfondi","duree":90,"prix":130,"style":true},
+{"id":"cranien30","groupe":"Massage crânien","nom":"Massage crânien","duree":30,"prix":50,"style":false},
+{"id":"cranien45","groupe":"Massage crânien","nom":"Massage crânien","duree":45,"prix":70,"style":false},
+{"id":"cranien60","groupe":"Massage crânien","nom":"Massage crânien","duree":60,"prix":90,"style":false},
+{"id":"evasion","groupe":"Les rituels signature","nom":"Rituel Évasion","duree":60,"prix":90,"style":true},
+{"id":"harmonie","groupe":"Les rituels signature","nom":"Rituel Harmonie","duree":90,"prix":130,"style":true},
+{"id":"amatera","groupe":"Les rituels signature","nom":"Rituel AMATERA","duree":120,"prix":160,"style":true}
+];
+const z = n => String(n).padStart(2, '0'), iso = d => `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())}`;
+const ts = s => +new Date(s.replace(' ', 'T')), loc = t => { const d = new Date(t); return `${iso(d)} ${z(d.getHours())}:${z(d.getMinutes())}`; };
+const dans = n => { const d = new Date(); d.setDate(d.getDate() + n); return d; }, K = 'amatera-demo';
+const journee = [['09:00', '20:00']];
+let B = {rdv: [], fermetures: [], reglages: {horaires: {1: [], 2: [], 3: journee, 4: [], 5: [], 6: journee, 7: []}, pause: 30, pas: 30, delai: 12, jours: 30, telephone: '+41 77 276 13 70', email: '', adresse: '', alerte: ''}};
+const refus = m => { throw new Error(m); }, soin = i => SOINS.find(s => s.id === i) || refus('Choisissez un soin.');
+const pris = (a, b) => B.rdv.some(r => r.etat !== 'annule' && a < ts(r.fin) + B.reglages.pause * 6e4 && b + B.reglages.pause * 6e4 > ts(r.debut));
+const libres = (d, m) => B.fermetures.includes(d) ? [] : (B.reglages.horaires[new Date(d + 'T12:00').getDay() || 7] || []).flatMap(([a, b]) => { const l = []; for (let t = ts(d + ' ' + a); t + m * 6e4 <= ts(d + ' ' + b); t += B.reglages.pas * 6e4) if (t >= Date.now() + B.reglages.delai * 36e5 && !pris(t, t + m * 6e4)) l.push(loc(t).slice(11)); return l; });
+const creer = (s, d, etat) => { const t = ts(d.date + ' ' + d.heure), r = {id: 'd' + Math.random().toString(36).slice(2), cle: 'demo', soin: s.nom + (s.style ? (d.style === 'decontractant' ? ' (décontractant)' : ' (relaxant)') : ''), duree: s.duree, prix: s.prix, debut: loc(t), fin: loc(t + s.duree * 6e4), prenom: d.prenom, telephone: d.telephone || '', etat}; B.rdv.push(r); return r; };
+const vue = r => ({rdv: {...r, adresse: B.reglages.adresse || 'La Chaux-de-Fonds'}});
+const etat = () => JSON.parse(JSON.stringify({...B, rdv: [...B.rdv].sort((a, b) => a.debut < b.debut ? -1 : 1), soins: SOINS, flux: 'https://votre-site.ch/api.php?a=flux&cle=…'}));
+const A = {
+  infos: () => ({ouvert: Object.values(B.reglages.horaires).some(x => x.length), soins: SOINS, ...B.reglages}),
+  libres: d => ({jours: Object.fromEntries(Array.from({length: +B.reglages.jours + 1}, (_, i) => iso(dans(i))).map(x => [x, libres(x, soin(d.soin).duree)]).filter(x => x[1].length))}),
+  reserver(d) {
+    if (d.prenom.trim().length < 2) refus('Merci d’indiquer votre prénom.');
+    if (d.telephone.replace(/\D/g, '').length < 9) refus('Le numéro de téléphone semble incomplet.');
+    if (!d.femme) refus('Les soins sont réservés aux femmes : merci de cocher la case.');
+    const s = soin(d.soin); if (!libres(d.date, s.duree).includes(d.heure)) refus('Ce créneau n’est plus libre. Choisissez-en un autre.');
+    return vue(creer(s, d, 'attente'));
+  },
+  annuler(d) { const r = B.rdv.find(x => x.id === d.id); r.etat = 'annule'; r.par_cliente = true; return vue(r); },
+  admin: etat, cle: etat,
+  motdepasse: () => refus('Dans la démonstration, il n’y a pas de mot de passe.'), deconnexion: () => refus('Dans la démonstration, il n’y a pas de connexion.'),
+  etat(d) { const i = B.rdv.findIndex(x => x.id === d.id), r = B.rdv[i]; if (d.etat === 'efface') B.rdv.splice(i, 1); else { if (r.etat === 'annule' && pris(ts(r.debut), ts(r.fin))) refus('Cette heure a été reprise.'); r.etat = d.etat; } return etat(); },
+  ajouter(d) { const s = soin(d.soin), t = ts(d.date + ' ' + d.heure); if (t < Date.now()) refus('Cette heure est passée.'); if (pris(t, t + s.duree * 6e4)) refus('Un autre rendez-vous occupe déjà cette heure, pause comprise.'); creer(s, d, 'confirme'); return etat(); },
+  horaires(d) { for (const l of Object.values(d.horaires)) for (const [a, b] of l) if (!a || !b || a >= b) refus('Une plage horaire est incomplète ou à l’envers.'); Object.assign(B.reglages, {horaires: d.horaires, pause: +d.pause, pas: +d.pas, delai: +d.delai, jours: +d.jours}); return etat(); },
+  fermeture(d) { B.fermetures = B.fermetures.filter(x => x !== d.date); if (d.fermer) B.fermetures.push(d.date); B.fermetures.sort(); return etat(); },
+  coordonnees(d) { Object.assign(B.reglages, d); return etat(); }
+};
+window.api = async (a, d) => { const [n, q] = a.split('?'); return A[n](d || Object.fromEntries(new URLSearchParams(q))); };
+
+const bouton = document.getElementById('bascule'), adm = document.getElementById('adm');
+const voir = () => {
+  const g = location.hash === '#administration'; document.body.classList.toggle('gestion', g); adm.hidden = !g;
+  bouton.textContent = g ? 'Retour au site' : 'Voir l’administration'; bouton.href = g ? '#rendez-vous' : '#administration';
+  if (g) { ouvrirAdmin(); scrollTo(0, 0); } else { demarrer(); const c = location.hash && document.querySelector(location.hash); if (c) c.scrollIntoView(); }
+};
+let avant = location.hash === '#administration';
+addEventListener('hashchange', () => { const g = location.hash === '#administration'; if (g !== avant) { avant = g; voir(); } });
+const indispo = (e, t) => { e.preventDefault(); const n = e.target.closest('#fiche,#adm').querySelector('#note,#avis'); n.className = 'bien'; n.textContent = t; n.scrollIntoView({block: 'center'}); };
+document.addEventListener('click', e => {
+  if (e.target.id === 'ics') indispo(e, 'Sur le vrai site, ce bouton ouvre l’agenda du téléphone. Essayez Google Agenda ici.');
+  if (e.target.id === 'copier') { e.stopImmediatePropagation(); indispo(e, 'Le lien d’annulation existera sur le vrai site.'); }
+  if (e.target.id === 'abo') indispo(e, 'L’abonnement à l’agenda fonctionne une fois le site en ligne.');
+}, true);
+voir();
+}
+</script></body></html>
