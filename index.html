@@ -246,7 +246,7 @@ nav a:not(.btn){display:none}
 <article id="protection-des-donnees" tabindex="-1" hidden>
 <h1>Protection des données</h1>
 <p>Cette page explique quelles données personnelles le site Amatera traite et pourquoi, conformément à la loi fédérale suisse sur la protection des données (LPD). État au 25 décembre 2026.</p>
-<h2>Responsable du traitement</h2><dl><dt>Nom</dt><dd data-info="exploitante"></dd><dt>Enseigne</dt><dd>Amatera</dd><dt>Adresse</dt><dd data-info="adresse"></dd><dt>Téléphone</dt><dd data-info="telephone"></dd><dt>E-mail</dt><dd data-info="email"></dd></dl>
+<h2>Responsable du traitement</h2><dl><dt>Nom</dt><dd>Kernamie (identité complète dans les <a href="#mentions-legales">mentions légales</a>)</dd><dt>Enseigne</dt><dd>Amatera</dd><dt>Adresse</dt><dd data-info="adresse"></dd><dt>Téléphone</dt><dd data-info="telephone"></dd><dt>E-mail</dt><dd data-info="email"></dd></dl>
 <h2>Données traitées</h2>
 <ul><li><b>Quand vous demandez un rendez-vous :</b> votre prénom, votre numéro de téléphone, le soin choisi, son prix, la date, l’heure et l’état de la demande.</li>
 <li><b>Quand vous appelez :</b> les mêmes informations peuvent être notées pour fixer le rendez-vous.</li>
@@ -493,7 +493,7 @@ const vues = {
     return `<section class="boite"><h2>Mon agenda</h2><p>Abonnez votre téléphone une seule fois : les rendez-vous y apparaissent ensuite tout seuls. La mise à jour peut prendre jusqu’à une heure ou plus, selon le téléphone.</p>
       <a class="btn" id="abo" href="${h(E.flux.replace(/^https?:/, 'webcal:'))}">Ajouter à l’agenda de ce téléphone</a>
       <label>Adresse, pour Google Agenda<input id="adm-flux" readonly value="${h(E.flux)}"></label><p>Gardez cette adresse pour vous : elle donne accès à tous les rendez-vous.</p><button type="button" class="clair" id="cle">Renouveler l’adresse</button></section>
-    <form class="boite" id="coo"><h2>Coordonnées</h2><p>Affichées sur le site. Un champ vide n’apparaît pas.</p>${champ('telephone', 'Téléphone', g.telephone, 'type="tel"')}${champ('email', 'E-mail', g.email, 'type="email"')}${champ('adresse', 'Adresse', g.adresse)}${champ('exploitante', 'Prénom et nom de l’exploitante (mentions légales et protection des données)', g.exploitante)}${champ('hebergeur', 'Hébergeur du site (nom et adresse, pour les mentions légales)', g.hebergeur)}${champ('ide', 'Numéro d’entreprise IDE, si vous en avez un', g.ide)}
+    <form class="boite" id="coo"><h2>Coordonnées</h2><p>Affichées sur le site. Un champ vide n’apparaît pas.</p>${champ('telephone', 'Téléphone', g.telephone, 'type="tel"')}${champ('email', 'E-mail', g.email, 'type="email"')}${champ('adresse', 'Adresse', g.adresse)}${champ('exploitante', 'Prénom et nom de l’exploitante (affichés uniquement dans les mentions légales)', g.exploitante)}${champ('hebergeur', 'Hébergeur du site (nom et adresse, pour les mentions légales)', g.hebergeur)}${champ('ide', 'Numéro d’entreprise IDE, si vous en avez un', g.ide)}
       ${champ('alerte', 'Me prévenir des demandes à cette adresse e-mail (non affichée)', g.alerte, 'type="email"')}<button class="btn">Enregistrer</button></form>
     <form class="boite" id="mdp"><h2>Mot de passe</h2>${champ('ancien', 'Mot de passe actuel', '', 'type="password" required autocomplete="current-password"')}${champ('nouveau', 'Nouveau mot de passe', '', 'type="password" required minlength="10" autocomplete="new-password"')}<button class="btn">Changer</button></form>
     <button type="button" class="clair" id="sortie">Se déconnecter</button>`;
@@ -547,7 +547,7 @@ const z = n => String(n).padStart(2, '0'), iso = d => `${d.getFullYear()}-${z(d.
 const ts = s => +new Date(s.replace(' ', 'T')), loc = t => { const d = new Date(t); return `${iso(d)} ${z(d.getHours())}:${z(d.getMinutes())}`; };
 const dans = n => { const d = new Date(); d.setDate(d.getDate() + n); return d; }, K = 'amatera-demo';
 const journee = [['09:00', '20:00']];
-let B = {rdv: [], fermetures: [], reglages: {horaires: {1: [], 2: [], 3: journee, 4: [], 5: [], 6: journee, 7: []}, pause: 30, pas: 30, delai: 12, jours: 30, telephone: '+41 77 276 13 70', email: '', adresse: '', alerte: '', hebergeur: '', ide: '', exploitante: ''}};
+let B = {rdv: [], fermetures: [], reglages: {horaires: {1: [], 2: [], 3: journee, 4: [], 5: [], 6: journee, 7: []}, pause: 30, pas: 30, delai: 12, jours: 30, telephone: '+41 77 276 13 70', email: '', adresse: '', alerte: '', hebergeur: '', ide: '', exploitante: 'Kernamie Auger'}};
 const refus = m => { throw new Error(m); }, soin = i => SOINS.find(s => s.id === i) || refus('Choisissez un soin.');
 const pris = (a, b) => B.rdv.some(r => r.etat !== 'annule' && a < ts(r.fin) + B.reglages.pause * 6e4 && b + B.reglages.pause * 6e4 > ts(r.debut));
 const libres = (d, m) => B.fermetures.includes(d) ? [] : (B.reglages.horaires[new Date(d + 'T12:00').getDay() || 7] || []).flatMap(([a, b]) => { const l = []; for (let t = ts(d + ' ' + a); t + m * 6e4 <= ts(d + ' ' + b); t += B.reglages.pas * 6e4) if (t >= Date.now() + B.reglages.delai * 36e5 && !pris(t, t + m * 6e4)) l.push(loc(t).slice(11)); return l; });
